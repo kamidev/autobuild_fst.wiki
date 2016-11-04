@@ -173,8 +173,7 @@ Activate the virtualenv with this command. The prompt automatically changes to s
 
 > (fst) [fst@fst-server py_env]$ python
 
-> Python 3.5.2 (default, Jun 27 2016, 14:02:55). 
-> Exit Python with Ctrl-D. 
+> Python 3.5.2 
 
 
 Use this command to exit your virtualenv.
@@ -183,8 +182,7 @@ Use this command to exit your virtualenv.
 
 > [fst@fst-server py_env]$ python
 
-> Python 2.7.5 (default, Sep 15 2016, 22:37:39). 
-> Exit Python with Ctrl-D.
+> Python 2.7.5
 
 
 Logout from your server. If you have snapshot facilites, this is a good time to backup your work.
