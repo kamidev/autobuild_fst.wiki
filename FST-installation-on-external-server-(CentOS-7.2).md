@@ -265,11 +265,10 @@ Use the file ”/etc/nginx/nginx.conf” to configure external web traffic.
 > cd ~/fst
 > sudo cp /etc/nginx/nginx.conf nginx.conf.bak
 
-* Replace with FST-specific configuration 
+* Replace original configuration file with FST-specific 
 
+> cd ~fst
 > sudo cp  deploy/nginx/nginx.conf /etc/nginx/nginx.conf
-
-* Open the new file
 > sudo vi /etc/nginx/nginx.conf
 
 Find this part:
