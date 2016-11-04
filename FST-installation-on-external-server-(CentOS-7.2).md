@@ -195,7 +195,7 @@ Currently the latest version is the develop branch of https://github.com/kamidev
 
 > export FST_REPO=https://github.com/kamidev/autobuild_fst.git
 
-> git clone $FST_REPO fs
+> git clone $FST_REPO fst
 
 > cd fst
 
@@ -218,45 +218,58 @@ Here is a more detailed deployment tutorial for Django and CentOS 7.2: https://w
 
 ### Part D - Setup FST demo database ###
 
-1. Run simple test suite
+* Run simple test suite
+
 > source ~/py_env/fst/bin/activate
+
 > cd fst
+
 > python manage.py test
 
-2. Patch some Swedish translations
+
+* Patch some Swedish translations
 
 > cp -r deploy/dj10_translation_fix/LC_MESSAGES/ /home/fst/py_env/fst/lib/python3.5/site-packages/django/contrib/admin/locale/sv
 
-3. Run tests tests again
+
+* Run tests again
 
 > python manage.py test
-1. 
-2. Install FST testdata
+
+* Install FST demo database
 
 > ./deploy/reset_testdb.sh
 
 
 ### Part E - Webserver configuration ###
 
-1. Test running FST with development webserver
+* Test running FST with development webserver
 
 > python manage.py runserver <IP-OF-YOUR-SERVER>:8000
 
-Performing system checks...
-System check identified no issues (0 silenced).
-November 02, 2016 - 13:36:00
-Django version 1.10.2, using settings 'fst_web.settings'
-Starting development server at <IP-OF-YOUR-SERVER>:8000/
+> Performing system checks...
 
-Open ”http://<IP-OF-YOUR-SERVER>:8000” with a web browser and login as ’admin’. 
-Check that everything looks good, then hit ^C and return to the terminal.
+> System check identified no issues (0 silenced).
 
-NOTE! if can get this error message: "You may need to add <IP-OF-YOUR-SERVER> to ALLOWED_HOSTS.". Fix this by adding your IP-address in the right config file.
+> November 02, 2016 - 13:36:00
+
+> Django version 1.10.2, using settings 'fst_web.settings'
+
+> Starting development server at <IP-OF-YOUR-SERVER>:8000/
+
+
+Open ”http://<IP-OF-YOUR-SERVER>:8000” with a web browser. You will probably see an error messaged.
+
+> You may need to add <IP-OF-YOUR-SERVER> to ALLOWED_HOSTS.
+
+* Fix error message by adding your IP-address to the right config file.
 
 > vi fst_web/demo_settings.py
+
 Find the line with 'ALLOWED_HOSTS' and replace 'xxx.xx.xxx.xxx' with your ip-address. 
 
-2. Test FST with Gunicorn
+
+* Test FST with Gunicorn
 
 Gunicorn is a production web server that works well with Django.
 
