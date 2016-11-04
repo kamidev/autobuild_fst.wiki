@@ -247,6 +247,7 @@ Here is a more detailed deployment tutorial for Django and CentOS 7.2: https://w
 
 > python manage.py runserver <IP-OF-YOUR-SERVER>:8000
 
+
 > Performing system checks...
 
 > System check identified no issues (0 silenced).
@@ -278,7 +279,7 @@ Gunicorn is a production web server that works well with Django.
 Open ”http://<IP-OF-YOUR-SERVER>:8000” with a web browser and login as ’admin’.
 If everything looks good, then hit ^C and return to the terminal.
 
-3. Setup Gunicorn systemd service file for FST
+* Setup Gunicorn systemd service file for FST
  
 Copy the default version of this file to the right place
 > cd ~/fst/
