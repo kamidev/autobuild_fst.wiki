@@ -1,7 +1,3 @@
-
-## FST installation on external server (CentOS 7.2) ##
-
-
 ###### CONTENT OF THIS GUIDE ######
 
 -  Intro
