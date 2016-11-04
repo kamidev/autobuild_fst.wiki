@@ -111,7 +111,6 @@ ssh -i YOUR_SSH_KEY <FST-USER>@IP-OF-SERVER
 If something goes wrong, more information can be found here:
 
 https://www.digitalocean.com/community/tutorials/how-to-connect-to-your-droplet-with-ssh 
-
 https://www.digitalocean.com/community/tutorials/initial-server-setup-with-centos-7
 
 
