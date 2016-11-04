@@ -189,25 +189,31 @@ Logout from your server. If you have snapshot facilites, this is a good time to 
 
 ### Part C - Install the latest version of FST ###
 
-1. Fetch the latest version of FST from Github
+* Fetch the latest version of FST from Github
 
 Currently the latest version is the develop branch of https://github.com/kamidev/autobuild_fst.git. This will change in later versions of this document.
 
 > export FST_REPO=https://github.com/kamidev/autobuild_fst.git
 
 > git clone $FST_REPO fs
+
 > cd fst
+
 > git checkout develop  # This will be unnecessary later
 
-2. Install dependencies
+
+* Install dependencies
 
 > source ~/py_env/fst/bin/activate
+
 > pip install -r requirements.txt
 
-If you get a questiom about upgrading pip, follow instructions
+If you are asked to upgrade pip, just follow instructions.
 
 > python manage.py
+
 If it worked, the terminal displays a help text from Django.
+
 
 Here is a detailed deployment tutorial for Django and CentOS 7.2: https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-centos-7. Note! Skip the Postgres and Python parts of this tutorial.
 
