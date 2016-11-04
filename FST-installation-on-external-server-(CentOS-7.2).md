@@ -31,16 +31,13 @@ https://help.github.com
 
 Follow the instructions and accept the new connection. Change your password on first login. 
 
-* Login using SSH keys
+> logout
 
-For testing purposes it’s probably best to create a new SSH key. Choose the SSH key you want. Then do this from your local machine.
 
-> ssh-copy-id ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
-> ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
 
-SSH login should now work without password.
+* Create a new user with sudo rights. 
 
-* Create a new user with sudo rights
+Let's name the user 'fst'.
 
 > ssh -i <YOUR_SSH_KEY> root@<IP-OF-SERVER>
 
@@ -52,13 +49,27 @@ SSH login should now work without password.
 
 > logout
 
-Check that the password of your new user works. You will need it later! .
+Check the password of your new user. You will need it later!
 
 > ssh fst@IP-OF-SERVER
+
 > logout
 
 
-* Setup SSH access without password for your new user
+* Setup SSH login without password for your new user
+
+Here is how to create SSH keys: 
+
+https://help.github.com/articles/checking-for-existing-ssh-keys/
+
+https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
+
+For testing purposes it’s best to create a new SSH key. Choose the SSH key you want, then do this from your local machine.
+
+> ssh-copy-id ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
+> ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
+
+SSH login should now work without password.
 
 Upload the key from your local machine, then log in again. Now it should work without password.
 
@@ -66,10 +77,6 @@ Upload the key from your local machine, then log in again. Now it should work wi
 > ssh -i <YOUR_SSH_KEY> <FST-USER>@<IP-OF-SERVER>
 
 If something goes wrong, try one of these step-by-step instructions:
-
-https://help.github.com/articles/checking-for-existing-ssh-keys/
-
-https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 
 https://www.digitalocean.com/community/tutorials/how-to-connect-to-your-droplet-with-ssh 
 
