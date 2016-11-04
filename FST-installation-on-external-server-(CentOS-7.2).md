@@ -280,6 +280,7 @@ Find this part:
             listen 80;
             server_name xx.sxx.xsx.xxx;
 
+
 Replace ”xx.xxx.xsx.xxx” with <YOUR_IP_OR_DOMAIN> and save the file.
 
 
@@ -289,12 +290,14 @@ Replace ”xx.xxx.xsx.xxx” with <YOUR_IP_OR_DOMAIN> and save the file.
 
 > chmod 710 /home/fst
 
+
 * Then test your nginx configuration
 > sudo nginx -t
 
-* If no errors are present, start service and enable restart at boot:
-> sudo systemctl start nginx
 
+* If no errors are present, start service and enable restart at boot:
+
+> sudo systemctl start nginx
 > sudo systemctl enable nginx
 
 You should now be able to go to <YOUR_IP_OR_DOMAIN> and see FST in your browser!
