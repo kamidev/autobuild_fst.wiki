@@ -73,13 +73,13 @@ Choose the SSH key you want and upload the key from your local machine.
 
 > ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 
-SSH login should now work without password.
+You should now be able to log in without password.
 
 
 * Disable root login
 
 
-> ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
+> ssh -i YOUR_SSH_KEY root@IP-OF-SERVER
 
 Edit your SSH configuration 
 
@@ -99,13 +99,13 @@ Save file. Then restart SSH and logout
 
 * Now check your logins
 
-Root login is insecure. This should fail!
+This should fail! Allowing root login is insecure.
 
-> ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
+> ssh -i YOUR_SSH_KEY root@IP-OF-SERVER
 
-Logging in as the right user should work.
+This is safer.
 
-ssh -i <YOUR_SSH_KEY> <FST-USER>@IP-OF-SERVER
+ssh -i YOUR_SSH_KEY <FST-USER>@IP-OF-SERVER
 
 
 If something goes wrong, more information can be found here:
