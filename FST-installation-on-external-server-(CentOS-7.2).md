@@ -94,14 +94,15 @@ Edit your SSH configuration
 Find the line: 	#PermitRootLogin yes 
 
 Change it to: 	PermitRootLogin no
-Save file and exit editor
 
-Restart SSH and logout
+Save file. Then restart SSH and logout
+
+
 > systemctl reload sshd
 
 > logout 
 
-6. now check your logins
+* Now check your logins
 
 This should fail
 > ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
@@ -110,7 +111,7 @@ And this hould work!
 ssh -i <YOUR_SSH_KEY> <FST-USER>@IP-OF-SERVER
 
 
-Step-by-step-description can be found here:
+More detailed step-by-step-description are here:
 https://www.digitalocean.com/community/tutorials/initial-server-setup-with-centos-7
 
 
