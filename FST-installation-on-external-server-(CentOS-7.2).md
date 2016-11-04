@@ -40,14 +40,6 @@ Choose a SSH key, then do this from your local machine:
 SSH login should now work without password.
 > ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
 
-If something goes wrong, try one of these step-by-step instructions:
-
-https://help.github.com/articles/checking-for-existing-ssh-keys/
-
-https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
-
-https://www.digitalocean.com/community/tutorials/how-to-connect-to-your-droplet-with-ssh 
-
 * Create a new user with sudo rights
 
 > ssh -i <YOUR_SSH_KEY> root@<IP-OF-SERVER>
@@ -58,6 +50,14 @@ https://www.digitalocean.com/community/tutorials/how-to-connect-to-your-droplet-
 > logout
 
 Check that your new user can login!
+
+If something goes wrong, try one of these step-by-step instructions:
+
+https://help.github.com/articles/checking-for-existing-ssh-keys/
+
+https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
+
+https://www.digitalocean.com/community/tutorials/how-to-connect-to-your-droplet-with-ssh 
 
 > ssh fst@IP-OF-SERVER
 > logout
