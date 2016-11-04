@@ -99,14 +99,16 @@ Save file. Then restart SSH and logout
 
 * Now check your logins
 
-This should fail
+Root login is insecure. This should fail!
+
 > ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
 
-And this hould work!
+Logging in as the right user should work.
+
 ssh -i <YOUR_SSH_KEY> <FST-USER>@IP-OF-SERVER
 
 
-If something went wrong, more information is here:
+If something goes wrong, more information can be found here:
 
 https://www.digitalocean.com/community/tutorials/how-to-connect-to-your-droplet-with-ssh 
 
