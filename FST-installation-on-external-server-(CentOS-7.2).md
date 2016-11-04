@@ -247,6 +247,7 @@ Here is a more detailed deployment tutorial for Django and CentOS 7.2: https://w
 
 > python manage.py runserver <IP-OF-YOUR-SERVER>:8000
 
+You should see something like this...
 
 > Performing system checks...
 
