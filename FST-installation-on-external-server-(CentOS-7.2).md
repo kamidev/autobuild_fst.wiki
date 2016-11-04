@@ -261,15 +261,15 @@ Now FST is running but not yet visible on the Internet.
 
 Use the file ”/etc/nginx/nginx.conf” to configure external web traffic. 
 
-1. Backup existing default file
+* Backup existing default file
 > cd ~/fst
 > sudo cp /etc/nginx/nginx.conf nginx.conf.bak
 
-2. Replace with FST-specific configuration 
+* Replace with FST-specific configuration 
 
 > sudo cp  deploy/nginx/nginx.conf /etc/nginx/nginx.conf
 
-3. Open the new file
+* Open the new file
 > sudo vi /etc/nginx/nginx.conf
 
 Find this part:
