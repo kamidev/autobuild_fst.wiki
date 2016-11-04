@@ -345,7 +345,7 @@ Go to <YOUR_IP_OR_DOMAIN> with a webbrowser. You should new seee FST!
 ### Part G - Clean up and secure your configuration ###
 
 
-It’s probably easiest to get FST up and running first and then performing these additional steps.
+It’s probably easiest to get FST up and running before performing these additional steps.
 
 
 Instructions for configuring firewall, timeserver and swap file: 
