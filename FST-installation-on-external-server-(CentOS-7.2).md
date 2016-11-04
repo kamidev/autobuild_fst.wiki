@@ -45,11 +45,27 @@ SSH login should now work without password.
 > ssh -i <YOUR_SSH_KEY> root@<IP-OF-SERVER>
 
 > adduser fst 
+
 > passwd fst
+
 > gpasswd -a fst wheel
+
 > logout
 
-Check that your new user can login! If something goes wrong, try one of these step-by-step instructions:
+Check that the password of your new user works. You will need it later! .
+
+> ssh fst@IP-OF-SERVER
+> logout
+
+
+* Setup SSH access without password for your new user
+
+Upload the key from your local machine, then log in again. Now it should work without password.
+
+> ssh-copy-id ssh -i <YOUR_SSH_KEY> fst@IP-OF-SERVER
+> ssh -i <YOUR_SSH_KEY> <FST-USER>@<IP-OF-SERVER>
+
+If something goes wrong, try one of these step-by-step instructions:
 
 https://help.github.com/articles/checking-for-existing-ssh-keys/
 
@@ -57,23 +73,9 @@ https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-s
 
 https://www.digitalocean.com/community/tutorials/how-to-connect-to-your-droplet-with-ssh 
 
-> ssh fst@IP-OF-SERVER
-> logout
 
-Remember to save the password of your new user! You will need it.
+* Disable root login
 
-* Setup SSH access without password for your new user
-
-Upload the key from your local machine. Login with password.
-> ssh-copy-id ssh -i <YOUR_SSH_KEY> fst@IP-OF-SERVER
-
-Log in again. This time it should work without password.
-> ssh -i <YOUR_SSH_KEY> <FST-USER>@<IP-OF-SERVER>
-
- Disable root login
-
-Step-by-step-description can be found here:
-https://www.digitalocean.com/community/tutorials/initial-server-setup-with-centos-7
 
 > ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
 
@@ -91,17 +93,14 @@ Restart SSH and logout
 6. now check your logins
 
 This should fail!
-> ssh -i <YOUR_SSH_KEY> root@<IP-OF-YOUR-FST-SERVER>
+> ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
 
 This should work!
-ssh -i <YOUR_SSH_KEY> <FST-USER>@<IP-OF-YOUR-FST-SERVER>
+ssh -i <YOUR_SSH_KEY> <FST-USER>@IP-OF-SERVER
 
-7. Additional steps to make the server a bit more secure
 
-Instructions for configuring firewall, timeserver and swap file: 
-https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-centos-7-servers
-
-It’s probably easier to get FST up and running BEFORE performing these steps.
+Step-by-step-description can be found here:
+https://www.digitalocean.com/community/tutorials/initial-server-setup-with-centos-7
 
 
 ### Part B - Install FST prerequisites ###
@@ -304,6 +303,12 @@ Go to <YOUR_IP_OR_DOMAIN> with a webbrowser. You should new seee FST!
 
 ### Part G - Clean up and secure your configuration ###
 
-TBD
+
+It’s probably easiest to get FST up and running first and then performing these additional steps.
+
+
+Instructions for configuring firewall, timeserver and swap file: 
+https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-centos-7-servers
+
 
 
