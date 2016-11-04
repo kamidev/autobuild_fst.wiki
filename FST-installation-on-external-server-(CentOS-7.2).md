@@ -257,7 +257,6 @@ Start this service. Also make it restart at boot.
 Now FST is running but not yet visible on the Internet.
 
 
-
 ### Part F - Webproxy configuration ###
 
 Use the file ”/etc/nginx/nginx.conf” to configure external web traffic. 
@@ -298,14 +297,8 @@ Save the file.
 You should now be able to go to <YOUR_IP_OR_DOMAIN> and see FST in your browser!
 
 
-### End of part F ###
-
-
 ### Part G - Clean up and secure your configuration ###
 
 TBD
-
-### End of part F ###
-
 
 
