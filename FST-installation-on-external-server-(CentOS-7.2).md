@@ -28,6 +28,7 @@ https://help.github.com/articles/
 * Check your root login
 
 > ssh root@IP-OF-SERVER 
+
 Follow the instructions and accept the new connection. Change your password on first login. 
 
 * Login using SSH keys
@@ -36,9 +37,9 @@ For testing purposes it’s probably best to create a new SSH key.
 
 Choose a SSH key, then do this from your local machine:
 > ssh-copy-id ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
+> ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
 
 SSH login should now work without password.
-> ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
 
 * Create a new user with sudo rights
 
@@ -49,9 +50,7 @@ SSH login should now work without password.
 > gpasswd -a fst wheel
 > logout
 
-Check that your new user can login!
-
-If something goes wrong, try one of these step-by-step instructions:
+Check that your new user can login! If something goes wrong, try one of these step-by-step instructions:
 
 https://help.github.com/articles/checking-for-existing-ssh-keys/
 
