@@ -187,11 +187,7 @@ Use this command to exit your virtualenv.
 
 Logout from your server. If you have snapshot facilites, this is a good time to backup your work.
 
-### Part C - Install latest version of FST ###
-
-FST is built using the web framework Django. Here is a tutorial for deploying Django on Nginx and CentOS 7.2: https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-centos-7
-
-NOTE! FST currently doesn’t need Postgres and we have already installed Python 3. Ignore those parts of the tutorial.
+### Part C - Install the latest version of FST ###
 
 1. Fetch the latest version of FST from Github
 
@@ -213,6 +209,7 @@ If you get a questiom about upgrading pip, follow instructions
 > python manage.py
 If it worked, the terminal displays a help text from Django.
 
+Here is a detailed deployment tutorial for Django and CentOS 7.2: https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-centos-7. Note! Skip the Postgres and Python parts of this tutorial.
 
 ### Part D - Setup FST demo database ###
 
