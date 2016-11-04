@@ -183,8 +183,7 @@ Use this command to exit your virtualenv.
 
 > [fst@fst-server py_env]$ python
 
-> Python 2.7.5 (default, Sep 15 2016, 22:37:39)
-
+> Python 2.7.5 (default, Sep 15 2016, 22:37:39). 
 > Exit Python with Ctrl-D.
 
 
