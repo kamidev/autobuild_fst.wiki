@@ -122,60 +122,73 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-cento
 * Use the standard package manager to update installed packages
 
 > sudo yum -y update
+
 > sudo yum -y install epel-release 
+
 > sudo yum -y install nginx
  
+
 * Install Python 3
 
-Python 3 is the default Python on Ubuntu 16, but not yet on CentOS. Here is one way to install Python 3: https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-local-programming-environment-on-centos-7
+Python 3 is the default Python on Ubuntu 16, but not yet on CentOS. 
+
+Here is one way to install Python 3: https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-local-programming-environment-on-centos-7
 
 
 > sudo yum -y install yum-utils
+
 > sudo yum -y groupinstall development
+
 > sudo yum -y install https://centos7.iuscommunity.org/ius-release.rpm
+
 > sudo yum -y install python35u-3.5.2
 
-
 > python3.5 -V # currently returns "Python 3.5.23.5.2"
+
 
 * Install support for Python virtualenv
 
 
-A virtualenv is a Python-specific sandbox that keeps your application dependencies isolated and controlled. Installing inside a virtualenv is recommended for most Python applications.
+A virtualenv is a Python-specific sandbox that keeps your application dependencies isolated and controlled. Installing inside a virtualenv is recommended for most Python applications. Note! Python 3 and FST-specific commands will only work inside your virtualenv.
 
 > sudo yum -y install python35u-pip
+
 > sudo yum -y install python35u-devel
 
-5 Create a virtualenv for FST 
-
-Create a protected environment with it's own Python 3 libraries and only the software you install yourself. You can think of this as a sandbox. Note! Python 3 and FST-specific commands will only work inside your virtualenv. 
+* Create a virtualenv for FST. In this guide, we name it 'py_env'.
 
 
-mkdir ~/py_env
-cd ~/py_env
-pyvenv-3.5 fst # For this guide, we call it ’fst’.
+> mkdir ~/py_env
 
-6. Activating and deactivating your virtualenv
+> cd ~/py_env
+
+> pyvenv-3.5 fst # For this guide, we call it ’fst’.
+
+* Activating and deactivating your virtualenv
 
 
-Use this command to enter your virtualenv. The prompt automatically changes to show you the current virtualenv. 
+Activate the virtualenv with this command. The prompt automatically changes to show you the current virtualenv. 
 
-[fst@fst-server py_env]$ source ~/py_env/fst/bin/activate
+> [fst@fst-server py_env]$ source ~/py_env/fst/bin/activate
 
-Inside 'fst', your own Python is default
-(fst) [fst@fst-server py_env]$ python
-Python 3.5.2 (default, Jun 27 2016, 14:02:55)
-Exit Python with Ctrl-D. 
+> (fst) [fst@fst-server py_env]$ python
+
+> Python 3.5.2 (default, Jun 27 2016, 14:02:55). 
+> Exit Python with Ctrl-D. 
+
 
 Use this command to exit your virtualenv.
-(fst) [fst@fst-server py_env]$ deactivate
 
-Outside 'fst', the system Python is default
-[fst@fst-server py_env]$ python
-Python 2.7.5 (default, Sep 15 2016, 22:37:39)
-Exit Python with Ctrl-D.
+> (fst) [fst@fst-server py_env]$ deactivate
 
-Logout from your server. If you have snapshot facilites in your deployment environment, this is a good time to take a snapshot.
+> [fst@fst-server py_env]$ python
+
+> Python 2.7.5 (default, Sep 15 2016, 22:37:39)
+
+> Exit Python with Ctrl-D.
+
+
+Logout from your server. If you have snapshot facilites, this is a good time to backup your work.
 
 ### Part C - Install latest version of FST ###
 
