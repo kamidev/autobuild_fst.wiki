@@ -86,23 +86,26 @@ https://www.digitalocean.com/community/tutorials/how-to-connect-to-your-droplet-
 
 > ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
 
-Edit your SSH configuration
-# vi /etc/ssh/sshd_config
+Edit your SSH configuration 
+
+> vi /etc/ssh/sshd_config
+
 
 Find the line: 	#PermitRootLogin yes 
 Change it to: 	PermitRootLogin no
 Save file and exit editor
 
 Restart SSH and logout
-# systemctl reload sshd
-# logout 
+> systemctl reload sshd
+
+> logout 
 
 6. now check your logins
 
-This should fail!
+This should fail
 > ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
 
-This should work!
+And this hould work!
 ssh -i <YOUR_SSH_KEY> <FST-USER>@IP-OF-SERVER
 
 
