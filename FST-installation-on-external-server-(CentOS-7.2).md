@@ -143,7 +143,7 @@ Here is one way to install Python 3: https://www.digitalocean.com/community/tuto
 
 > sudo yum -y install python35u-3.5.2
 
-> python3.5 -V # currently returns "Python 3.5.23.5.2"
+> python3.5 -V  # currently returns "Python 3.5.2"
 
 
 * Install support for Python virtualenv
