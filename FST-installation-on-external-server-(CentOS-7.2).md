@@ -33,9 +33,8 @@ Follow the instructions and accept the new connection. Change your password on f
 
 * Login using SSH keys
 
-For testing purposes it’s probably best to create a new SSH key. 
+For testing purposes it’s probably best to create a new SSH key. Choose the SSH key you want. Then do this from your local machine.
 
-Choose a SSH key, then do this from your local machine:
 > ssh-copy-id ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
 > ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
 
