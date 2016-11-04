@@ -321,7 +321,7 @@ Find this part:
             server_name xx.sxx.xsx.xxx;
 
 
-Replace ”xx.xxx.xsx.xxx” with YOUR_IP_OR_DOMAIN and save the file.
+Replace ”xx.xxx.xsx.xxx” with YOUR_IP_ADDRESS and save the file.
 
 
 * setup some permissions
@@ -340,7 +340,11 @@ Replace ”xx.xxx.xsx.xxx” with YOUR_IP_OR_DOMAIN and save the file.
 
 > sudo systemctl enable nginx
 
-Go to YOUR_IP_OR_DOMAIN with a webbrowser. You should now seee FST!
+Go to YOUR_IP_ADDRESS with a webbrowser. You should now seee FST!
+
+If you want to use a domain name, you must also configure DNS. The exact steps depend on your hosting provider and is outside the scope of this guide. But here is one example of what you are likely to see:
+
+https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean
 
 
 ### Part G - Clean up and secure your configuration ###
