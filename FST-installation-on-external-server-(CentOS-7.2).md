@@ -300,7 +300,7 @@ Replace ”xx.xxx.xsx.xxx” with <YOUR_IP_OR_DOMAIN> and save the file.
 
 > sudo systemctl enable nginx
 
-You should now be able to go to <YOUR_IP_OR_DOMAIN> and see FST in your browser!
+Go to <YOUR_IP_OR_DOMAIN> with a webbrowser. You should new seee FST!
 
 
 ### Part G - Clean up and secure your configuration ###
