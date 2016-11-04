@@ -245,7 +245,7 @@ Here is a more detailed deployment tutorial for Django and CentOS 7.2: https://w
 
 * Test running FST with development webserver
 
-> python manage.py runserver <IP-OF-YOUR-SERVER>:8000
+> python manage.py runserver IP-OF-YOUR-SERVER:8000
 
 You should see something like this...
 
@@ -257,10 +257,10 @@ You should see something like this...
 
 > Django version 1.10.2, using settings 'fst_web.settings'
 
-> Starting development server at <IP-OF-YOUR-SERVER>:8000/
+> Starting development server at IP-OF-YOUR-SERVER:8000/
 
 
-Open ”http://<IP-OF-YOUR-SERVER>:8000” with a web browser. You will probably see an error messaged.
+Open ”http://<IP-OF-YOUR-SERVER>:8000” with a web browser. You will probably see an error message.
 
 > You may need to add <IP-OF-YOUR-SERVER> to ALLOWED_HOSTS.
 
@@ -275,10 +275,10 @@ Find the line with 'ALLOWED_HOSTS' and replace 'xxx.xx.xxx.xxx' with your ip-add
 
 Gunicorn is a production web server that works well with Django.
 
-> gunicorn --bind <IP-OF-YOUR-SERVER>:8000 fst_web.wsgi:application
+> gunicorn --bind IP-OF-YOUR-SERVER:8000 fst_web.wsgi:application
 
-Open ”http://<IP-OF-YOUR-SERVER>:8000” with a web browser and login as ’admin’.
-If everything looks good, then hit ^C and return to the terminal.
+Open ”http://IP-OF-YOUR-SERVER:8000” with a web browser and login as ’admin’.
+If everything looks good, then hit crtl-C and return to the terminal.
 
 * Setup Gunicorn systemd service file for FST
  
@@ -321,7 +321,7 @@ Find this part:
             server_name xx.sxx.xsx.xxx;
 
 
-Replace ”xx.xxx.xsx.xxx” with <YOUR_IP_OR_DOMAIN> and save the file.
+Replace ”xx.xxx.xsx.xxx” with YOUR_IP_OR_DOMAIN and save the file.
 
 
 * setup some permissions
@@ -340,7 +340,7 @@ Replace ”xx.xxx.xsx.xxx” with <YOUR_IP_OR_DOMAIN> and save the file.
 
 > sudo systemctl enable nginx
 
-Go to <YOUR_IP_OR_DOMAIN> with a webbrowser. You should new seee FST!
+Go to YOUR_IP_OR_DOMAIN with a webbrowser. You should now seee FST!
 
 
 ### Part G - Clean up and secure your configuration ###
