@@ -342,7 +342,9 @@ Replace ”xx.xxx.xsx.xxx” with YOUR_IP_ADDRESS and save the file.
 
 Go to YOUR_IP_ADDRESS with a webbrowser - you should now see FST!
 
-If you want to use a domain name, you must also configure DNS. The exact steps depend on your hosting provider and is outside the scope of this guide. But here is one example of what you are likely to see:
+* Configure DNS
+
+If you want to use a domain name instead of an IP address, you must configure DNS. The exact steps depends on your hosting provider. Here is one example of a typical procedure: 
 
 https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean
 
