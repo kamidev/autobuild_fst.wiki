@@ -76,11 +76,6 @@ Choose the SSH key you want and upload the key from your local machine.
 SSH login should now work without password.
 
 
-If something goes wrong, try one of these step-by-step instructions:
-
-https://www.digitalocean.com/community/tutorials/how-to-connect-to-your-droplet-with-ssh 
-
-
 * Disable root login
 
 
@@ -111,7 +106,10 @@ And this hould work!
 ssh -i <YOUR_SSH_KEY> <FST-USER>@IP-OF-SERVER
 
 
-More detailed step-by-step-description are here:
+If something went wrong, more information is here:
+
+https://www.digitalocean.com/community/tutorials/how-to-connect-to-your-droplet-with-ssh 
+
 https://www.digitalocean.com/community/tutorials/initial-server-setup-with-centos-7
 
 
