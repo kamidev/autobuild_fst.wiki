@@ -340,7 +340,7 @@ Replace ”xx.xxx.xsx.xxx” with YOUR_IP_ADDRESS and save the file.
 
 > sudo systemctl enable nginx
 
-Go to YOUR_IP_ADDRESS with a webbrowser. You should now seee FST!
+Go to YOUR_IP_ADDRESS with a webbrowser - you should now see FST!
 
 If you want to use a domain name, you must also configure DNS. The exact steps depend on your hosting provider and is outside the scope of this guide. But here is one example of what you are likely to see:
 
