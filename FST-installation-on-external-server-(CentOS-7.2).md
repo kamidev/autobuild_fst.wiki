@@ -297,6 +297,7 @@ Replace ”xx.xxx.xsx.xxx” with <YOUR_IP_OR_DOMAIN> and save the file.
 * If no errors are present, start service and enable restart at boot:
 
 > sudo systemctl start nginx
+
 > sudo systemctl enable nginx
 
 You should now be able to go to <YOUR_IP_OR_DOMAIN> and see FST in your browser!
