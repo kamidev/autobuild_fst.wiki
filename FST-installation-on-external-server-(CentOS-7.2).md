@@ -273,24 +273,24 @@ Use the file ”/etc/nginx/nginx.conf” to configure external web traffic.
 > sudo vi /etc/nginx/nginx.conf
 
 Find this part:
-...
-server {
-        listen 80;
-        server_name xx.sxx.xsx.xxx;
-...
+
+
+    server {
+            listen 80;
+            server_name xx.sxx.xsx.xxx;
 
 Replace ”xx.xxx.xsx.xxx” with <YOUR_IP_OR_DOMAIN>.
 Save the file.
 
-4. setup some permissions
+* setup some permissions
 
 > sudo usermod -a -G fst nginx
 > chmod 710 /home/fst
 
-5. Test your nginx configuration
+* Then test your nginx configuration
 > sudo nginx -t
 
-6. If no errors are present, start service and enable restart at boot:
+* If no errors are present, start service and enable restart at boot:
 > sudo systemctl start nginx
 > sudo systemctl enable nginx
 
