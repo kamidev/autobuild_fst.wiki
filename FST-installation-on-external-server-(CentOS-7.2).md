@@ -92,6 +92,7 @@ Edit your SSH configuration
 
 
 Find the line: 	#PermitRootLogin yes 
+
 Change it to: 	PermitRootLogin no
 Save file and exit editor
 
