@@ -259,16 +259,18 @@ Now FST is running but not yet visible on the Internet.
 
 ### Part F - Webproxy configuration ###
 
-Use the file ”/etc/nginx/nginx.conf” to configure external web traffic. 
+The file ”/etc/nginx/nginx.conf” can be used to configure external web traffic. 
 
-* Backup existing default file
+* Replace it with FST-specific file
+
 > cd ~/fst
+
 > sudo cp /etc/nginx/nginx.conf nginx.conf.bak
 
-* Replace original configuration file with FST-specific 
-
-> cd ~fst
 > sudo cp  deploy/nginx/nginx.conf /etc/nginx/nginx.conf
+
+* Then edit it.
+
 > sudo vi /etc/nginx/nginx.conf
 
 Find this part:
@@ -278,12 +280,13 @@ Find this part:
             listen 80;
             server_name xx.sxx.xsx.xxx;
 
-Replace ”xx.xxx.xsx.xxx” with <YOUR_IP_OR_DOMAIN>.
-Save the file.
+Replace ”xx.xxx.xsx.xxx” with <YOUR_IP_OR_DOMAIN> and save the file.
+
 
 * setup some permissions
 
 > sudo usermod -a -G fst nginx
+
 > chmod 710 /home/fst
 
 * Then test your nginx configuration
@@ -291,6 +294,7 @@ Save the file.
 
 * If no errors are present, start service and enable restart at boot:
 > sudo systemctl start nginx
+
 > sudo systemctl enable nginx
 
 You should now be able to go to <YOUR_IP_OR_DOMAIN> and see FST in your browser!
