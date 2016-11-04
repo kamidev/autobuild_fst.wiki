@@ -290,10 +290,9 @@ Replace ”xx.xxx.xsx.xxx” with <YOUR_IP_OR_DOMAIN> and save the file.
 
 > chmod 710 /home/fst
 
-
 * Then test your nginx configuration
-> sudo nginx -t
 
+> sudo nginx -t
 
 * If no errors are present, start service and enable restart at boot:
 
