@@ -69,9 +69,9 @@ For testing purposes it’s best to create a new SSH key.
 Choose the SSH key you want and upload the key from your local machine.
 
 
-> ssh-copy-id ssh -i <YOUR_SSH_KEY> fst@IP-OF-SERVER
+> ssh-copy-id ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 
-> ssh -i <YOUR_SSH_KEY> fst@IP-OF-SERVER
+> ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 
 SSH login should now work without password.
 
