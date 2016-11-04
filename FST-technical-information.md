@@ -1,4 +1,4 @@
-Welcome to the autobuild_fst wiki!
+Technical information FST
 
-[[FST installation on external server (CentOS 7.2)|FST installation on external server (CentOS 7.2)]]
+[[Installation on external server (CentOS 7.2)|FST installation on external server (CentOS 7.2)]]
 
