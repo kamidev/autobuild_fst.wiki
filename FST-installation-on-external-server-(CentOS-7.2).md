@@ -21,25 +21,24 @@ For convenience, we sometimes refer to material from other online installation t
 
 https://www.digitalocean.com/community/tutorials
 
-[https://help.github.com/articles/]
+https://help.github.com/articles/
 
 ### Part A - Server setup ###
 
-1. Check your root login
+* Check your root login
 
-> ssh root@YOUR-NEW-FST-SERVER
-
+> ssh root@IP-OF-SERVER 
 Follow the instructions and accept the new connection. Change your password on first login. 
 
-2. Login using SSH keys
+* Login using SSH keys
 
 For testing purposes it’s probably best to create a new SSH key. 
 
 Choose a SSH key, then do this from your local machine:
-> ssh-copy-id ssh -i <YOUR_SSH_KEY> root@<IP-OF-YOUR-FST-SERVER>
+> ssh-copy-id ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
 
 SSH login should now work without password.
-> ssh -i <YOUR_SSH_KEY> root@<IP-OF-YOUR-FST-SERVER>
+> ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
 
 If something goes wrong, try one of these step-by-step instructions:
 
@@ -49,36 +48,36 @@ https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-s
 
 https://www.digitalocean.com/community/tutorials/how-to-connect-to-your-droplet-with-ssh 
 
-3. Create a new user with sudo rights
+* Create a new user with sudo rights
 
-> ssh -i <YOUR_SSH_KEY> root@<IP-OF-YOUR-FST-SERVER>
+> ssh -i <YOUR_SSH_KEY> root@<IP-OF-SERVER>
 
-> adduser <FST-USER> 
-> passwd <FST-USER>
-> gpasswd -a <FST-USER> wheel
+> adduser fst 
+> passwd fst
+> gpasswd -a fst wheel
 > logout
 
 Check that your new user can login!
 
-> ssh <FST-USER>@<IP-OF-YOUR-FST-SERVER>
-# logout
+> ssh fst@IP-OF-SERVER
+> logout
 
 Remember to save the password of your new user! You will need it.
 
-4. Setup SSH access without password for your new user
+* Setup SSH access without password for your new user
 
 Upload the key from your local machine. Login with password.
-> ssh-copy-id ssh -i <YOUR_SSH_KEY> fst@<IP-OF-YOUR-FST-SERVER>
+> ssh-copy-id ssh -i <YOUR_SSH_KEY> fst@IP-OF-SERVER
 
 Log in again. This time it should work without password.
-> ssh -i <YOUR_SSH_KEY> <FST-USER>@<IP-OF-YOUR-FST-SERVER>
+> ssh -i <YOUR_SSH_KEY> <FST-USER>@<IP-OF-SERVER>
 
-5. Disable root login
+ Disable root login
 
 Step-by-step-description can be found here:
 https://www.digitalocean.com/community/tutorials/initial-server-setup-with-centos-7
 
-> ssh -i <YOUR_SSH_KEY> root@<IP-OF-YOUR-FST-SERVER>
+> ssh -i <YOUR_SSH_KEY> root@IP-OF-SERVER
 
 Edit your SSH configuration
 # vi /etc/ssh/sshd_config
