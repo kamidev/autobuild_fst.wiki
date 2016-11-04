@@ -18,7 +18,9 @@ NOTE! Before installing FST on a public server, make sure you feel comfortable i
 running FST on your local development machine. See the separate guide for local FST installation.
 
 For convenience, we sometimes refer to material from other online installation tutorials. In particular, these were useful:
-[https://www.digitalocean.com/community/tutorials]
+
+https://www.digitalocean.com/community/tutorials
+
 [https://help.github.com/articles/]
 
 ### Part A - Server setup ###
@@ -31,19 +33,20 @@ Follow the instructions and accept the new connection. Change your password on f
 
 2. Login using SSH keys
 
-For testing purposes it’s probably best to create a new SSH key.
+For testing purposes it’s probably best to create a new SSH key. 
 
-Step-by-step instructions for creating SSH keys:
-https://help.github.com/articles/checking-for-existing-ssh-keys/
-https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
-
-Then do this from your local machine:
+Choose a SSH key, then do this from your local machine:
 > ssh-copy-id ssh -i <YOUR_SSH_KEY> root@<IP-OF-YOUR-FST-SERVER>
 
 SSH login should now work without password.
 > ssh -i <YOUR_SSH_KEY> root@<IP-OF-YOUR-FST-SERVER>
 
-If something goes wrong, check more detailed instructions: 
+If something goes wrong, try one of these step-by-step instructions:
+
+https://help.github.com/articles/checking-for-existing-ssh-keys/
+
+https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
+
 https://www.digitalocean.com/community/tutorials/how-to-connect-to-your-droplet-with-ssh 
 
 3. Create a new user with sudo rights
