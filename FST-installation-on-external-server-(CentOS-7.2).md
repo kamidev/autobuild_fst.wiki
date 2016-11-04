@@ -202,20 +202,19 @@ Currently the latest version is the develop branch of https://github.com/kamidev
 > git checkout develop  # This will be unnecessary later
 
 
-* Install dependencies
+* Install dependencies. (If you are asked to upgrade pip, do it).
 
 > source ~/py_env/fst/bin/activate
 
 > pip install -r requirements.txt
 
-If you are asked to upgrade pip, just follow instructions.
-
 > python manage.py
 
-If it worked, the terminal displays a help text from Django.
+
+You should now see a list of commands from Django.
 
 
-Here is a detailed deployment tutorial for Django and CentOS 7.2: https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-centos-7. Note! Skip the Postgres and Python parts of this tutorial.
+Here is a more detailed deployment tutorial for Django and CentOS 7.2: https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-centos-7. Note! Skip the Postgres and Python parts of this tutorial.
 
 ### Part D - Setup FST demo database ###
 
