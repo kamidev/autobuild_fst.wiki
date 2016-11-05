@@ -5,5 +5,5 @@ _The primary users of FST are Swedish Government agencies. That is why the READM
 _However, for practical reasons code, comments, commit messages and the technical guides below are in English ._
 
 
-[[Installation on external server - CentOS 7.2|Server installation CentOS 7.2]]
+[[Installation on external server|Server installation FST]]
 
