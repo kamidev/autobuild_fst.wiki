@@ -161,7 +161,7 @@ We are using the way to install Python 3 described here: https://www.digitalocea
 3\. Install support for Python virtualenv
 
 
-A virtualenv is a Python-specific sandbox that keeps your application dependencies isolated and controlled. Installing inside a virtualenv is recommended for most Python applications. Note! Python 3 and FST-specific commands will only work inside your virtualenv.
+A virtualenv is a Python-specific sandbox for your application dependencies. Installing inside a virtualenv is recommended way for Python web applications. 
 
 > sudo yum -y install python35u-pip
 
@@ -178,6 +178,7 @@ A virtualenv is a Python-specific sandbox that keeps your application dependenci
 
 5\. Activating and deactivating your virtualenv
 
+Note! All FST-specific commands will only work inside your virtualenv. 
 
 Activate the virtualenv with this command. The prompt automatically changes to show you the current virtualenv. 
 
@@ -356,8 +357,7 @@ Go to YOUR_IP_ADDRESS with a webbrowser - you should now see FST!
 
 5\. Configure DNS
 
-_If you want to use a domain name instead of an IP address, you should also configure DNS. The exact steps depends on your hosting provider. Here is one example of a typical procedure: _
-
+_If you want to use a domain name instead of an IP address, you should also configure DNS. The exact steps depends on your hosting provider. Here is one example of a typical procedure: 
 _https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
 
 
