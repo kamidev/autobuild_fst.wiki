@@ -7,7 +7,7 @@
 - D Setup FST demo database
 - E Configure webserver 
 - F Configure webproxy
-- G Clean up and secure your configuration
+- G Clean up and secure your installation
 
 
 ### Intro ###
@@ -361,7 +361,7 @@ If you want to use a domain name instead of an IP address, you must configure DN
 https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean
 
 
-### Part G - Clean up and secure your configuration ###
+### Part G - Clean up and secure your installation ###
 
 
 It’s probably easiest to get FST up and running before performing these additional steps.
