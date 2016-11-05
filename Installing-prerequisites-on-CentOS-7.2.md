@@ -21,7 +21,7 @@ Python 3 is not yet the default on CentOS. There are several ways to install it,
 
 > sudo yum -y install https://centos7.iuscommunity.org/ius-release.rpm
 
-> sudo yum -y install python35u-3.5.2
+> sudo yum -y install python35u-3.5.2 python35u-pip
 
 > python3.5 -V  # currently returns "Python 3.5.2"
 
@@ -31,12 +31,11 @@ Python 3 is not yet the default on CentOS. There are several ways to install it,
 
 A virtualenv is a Python-specific sandbox for your application dependencies. Installing you application inside a virtualenv is highly recommended for Python web applications. 
 
-> sudo yum -y install python35u-pip
 
-> sudo yum -y install python35u-devel
+> pip3.5 install virtualenv virtualenvwrapper
+> echo 'export WORKON_HOME=~/.virtualenvs' >> ~/.bashrc 
+> echo 'VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3.5' >> ~/.bashrc
+> echo 'source /usr/bin/virtualenvwrapper.sh' >> ~/.bashrc
+> mkvirtualenv -p /usr/bin/python3.5 fst
+> deactivate
 
-> sudo yum -y install python-virtualenvwrapper
-
-> export WORKON_HOME=~/.virtualenvs
-
-> source /usr/bin/virtualenvwrapper.sh
