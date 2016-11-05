@@ -123,6 +123,8 @@ Allowing root login is insecure. Using a dedicated user is safer. If something g
 
 https://www.digitalocean.com/community/tutorials/initial-server-setup-with-centos-7
 
+https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04
+
 
 ### Part B - Install prerequisites ###
 
@@ -147,7 +149,7 @@ A virtualenv is a Python-specific sandbox for your application dependencies. Ins
 
 3\. Use your virtualenv
 
-Note! FST-specific commands only work inside your virtualenv. Learn how to work with it!
+Note! FST-specific commands only work inside your virtualenv.
 
 Enter using the command 'workon'. The prompt automatically changes to show you the current virtualenv. 
 
