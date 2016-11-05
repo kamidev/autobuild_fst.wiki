@@ -1,1 +1,42 @@
-f
+1\. Use the standard package manager to install 
+
+
+> sudo yum -y update
+
+> sudo yum -y install epel-release 
+
+> sudo yum -y install nginx
+ 
+
+2\. Install Python 3
+
+Python 3 is not yet the default on CentOS. 
+
+There are several ways to install Python 3, the one we use is described here: https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-local-programming-environment-on-centos-7.
+
+
+> sudo yum -y install yum-utils
+
+> sudo yum -y groupinstall development
+
+> sudo yum -y install https://centos7.iuscommunity.org/ius-release.rpm
+
+> sudo yum -y install python35u-3.5.2
+
+> python3.5 -V  # currently returns "Python 3.5.2"
+
+
+3\. Install support for Python virtualenv
+
+
+A virtualenv is a Python-specific sandbox for your application dependencies. Using a virtualenv is highly recommended for Python web applications. 
+
+> sudo yum -y install python35u-pip
+
+> sudo yum -y install python35u-devel
+
+> sudo yum -y install python-virtualenvwrapper
+
+> export WORKON_HOME=~/.virtualenvs
+
+> source /usr/bin/virtualenvwrapper.sh
