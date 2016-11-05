@@ -144,7 +144,7 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-cento
 
 Python 3 is the default Python on Ubuntu 16, but not yet on CentOS. 
 
-Here is one way to install Python 3: https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-local-programming-environment-on-centos-7
+We are using the way to install Python 3 described here: https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-local-programming-environment-on-centos-7.
 
 
 > sudo yum -y install yum-utils
