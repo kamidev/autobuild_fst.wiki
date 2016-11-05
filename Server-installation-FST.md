@@ -70,14 +70,14 @@ Logout from your server and check that your new user can login
 3\. Setup password-less login for your new user
 
 
-It may be best to create a new SSH key. Here is how to do that: 
+You may want to create a new SSH key first. Here is how to do that: 
 
 https://help.github.com/articles/checking-for-existing-ssh-keys/
 
 https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 
 
-Choose your SSH key and upload it from your local machine.
+Choose your SSH key and upload it from your local machine to the server.
 
 
 > ssh-copy-id ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
@@ -89,7 +89,7 @@ You should now be able to log in without password.
 > ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 
 
-4\. Disable root login by editing your server's SSH configuration 
+4\. Finally, disable root login by editing your server's SSH configuration 
 
 
 > ssh -i YOUR_SSH_KEY root@IP-OF-SERVER
@@ -109,7 +109,7 @@ Save file. Then restart SSH and logout
 > logout 
 
 
-5\. Check that your logins work as expected
+5\. Check your logins
 
 This should fail! 
 
