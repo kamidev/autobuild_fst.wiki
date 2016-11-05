@@ -149,7 +149,7 @@ A virtualenv is a Python-specific sandbox for your application dependencies. Ins
 
 > mkvirtualenv fst
 
-3\. Using your virtualenv
+3\. Use your virtualenv
 
 Note! FST-specific commands only work inside your virtualenv. Learn how to work with it!
 
@@ -162,7 +162,7 @@ Enter using the command 'workon'. The prompt automatically changes to show you t
 > Python 3.5.2 
 
 
-Use this command to exit your virtualenv.
+The 'deactivate' command exits your virtualenv.
 
 > (fst) [fst@fst-server ~]$ deactivate
 
