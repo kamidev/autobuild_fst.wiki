@@ -130,55 +130,14 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-cento
 
 ### Part B - Install prerequisites ###
 
+1\.Install prerequisites
 
-1\. Use the standard package manager to install 
+[[Installing prerequisites CentOS 7.2]]
 
-
-> sudo yum -y update
-
-> sudo yum -y install epel-release 
-
-> sudo yum -y install nginx
- 
-
-2\. Install Python 3
-
-Python 3 is the default Python on Ubuntu 16, but not yet on CentOS. 
-
-We are using the way to install Python 3 described here: https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-local-programming-environment-on-centos-7.
+2\. Create a virtualenv for FST named 'fst'.
 
 
-> sudo yum -y install yum-utils
-
-> sudo yum -y groupinstall development
-
-> sudo yum -y install https://centos7.iuscommunity.org/ius-release.rpm
-
-> sudo yum -y install python35u-3.5.2
-
-> python3.5 -V  # currently returns "Python 3.5.2"
-
-
-3\. Install support for Python virtualenv
-
-
-A virtualenv is a Python-specific sandbox for your application dependencies. Using a virtualenv is highly recommended for Python web applications. 
-
-> sudo yum -y install python35u-pip
-
-> sudo yum -y install python35u-devel
-
-
-4\. Create a virtualenv for FST named 'fst'.
-
-> sudo yum -y install python-virtualenvwrapper
-
-> export WORKON_HOME=~/.virtualenvs
-
-> source /usr/bin/virtualenvwrapper.sh
-
-
-5\. Using your virtualenv
+3\. Using your virtualenv
 
 Note! FST-specific commands only work inside your virtualenv. Learn how to work with it!
 
