@@ -26,11 +26,22 @@ https://help.github.com
 
 ### Part A - Server setup ###
 
-* Check your root login
 
-> ssh root@IP-OF-SERVER 
+This part describes how to setup a brand new server. 
 
-Follow the instructions and accept the new connection. Change your password on first login. 
+
+* First, make sure you can login and have root access.
+
+> ssh root@IP-OF-SERVER
+
+If this is your first login, you will see something like this.
+
+> The authenticity of host '123.123.123.123 (123.123.123.123)' can't be established.
+> ECDSA key fingerprint is
+> 79:95:46:1a:ab:37:11:8e:86:54:36:38:bb:3c:fa:c0.
+> Are you sure you want to continue connecting (yes/no)?
+
+Answer yes. Now change your root password and logout.
 
 > logout
 
@@ -38,7 +49,7 @@ Follow the instructions and accept the new connection. Change your password on f
 
 * Create a new user with sudo rights. 
 
-Let's name the user 'fst'.
+Let's create the user 'fst'. First login as root.
 
 > ssh -i <YOUR_SSH_KEY> root@<IP-OF-SERVER>
 
