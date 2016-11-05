@@ -58,7 +58,7 @@ The commands for adding users are slightly different on Ubuntu and CentOS.
 > adduser fst; passwd fst; gpasswd -a fst wheel  # CentOS version 
 
 
-Check that your new user can login
+Logout from your server and check that your new user can login
 
 > logout
 
@@ -67,7 +67,7 @@ Check that your new user can login
 > logout
 
 
-3\. Give password-less SSH access to your new user
+3\. Setup password-less login for your new user
 
 
 It may be best to create a new SSH key. Here is how to do that: 
