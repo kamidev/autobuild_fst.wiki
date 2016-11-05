@@ -61,7 +61,7 @@ Login as root again and create the user 'fst'.
 
 > logout
 
-Remember the password of your new user, you will need it!
+Remember the password of your new user. You will need it!
 
 > ssh fst@IP-OF-SERVER
 
