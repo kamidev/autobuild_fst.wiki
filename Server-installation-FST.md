@@ -133,7 +133,8 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-cento
 1\. Install prerequisites
 
 
-This part is a little different depending on what Linux distribution your server comes with. 
+Different Linux distributions have different installation routines. 
+Pick the right one for your server!
 
 
 [[Installing prerequisites on CentOS 7.2]]
@@ -193,7 +194,7 @@ _Currently the latest version is the develop branch of https://github.com/kamide
 NOTE! This must be done inside a Python virtualenv.
 
 
-> workon fst  # Activate virtualenv 'fst'
+> workon fst   # Activate virtualenv 'fst'
 
 > pip install --upgrade pip
 
@@ -245,7 +246,7 @@ You should see something like this...
 > Starting development server at IP-OF-YOUR-SERVER:8000/
 
 
-Open ”http://<IP-OF-YOUR-SERVER>:8000” with a web browser. You will probably see an error message.
+Open ”http://IP-OF-YOUR-SERVER:8000” with a web browser. You will probably see an error message.
 
 > You may need to add <IP-OF-YOUR-SERVER> to ALLOWED_HOSTS.
 
