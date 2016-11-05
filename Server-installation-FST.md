@@ -132,7 +132,7 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-cento
 
 1\.Install prerequisites
 
-[[Installing prerequisites CentOS 7.2]]
+[[Installing prerequisites on CentOS 7.2]]
 
 2\. Create a virtualenv for FST named 'fst'.
 
