@@ -23,6 +23,7 @@ https://www.digitalocean.com/community/tutorials
 
 https://help.github.com
 
+
 ### Part A - Server setup ###
 
 * Check your root login
