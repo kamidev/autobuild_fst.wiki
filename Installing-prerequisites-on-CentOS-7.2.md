@@ -33,9 +33,14 @@ A virtualenv is a Python-specific sandbox for your application dependencies. Ins
 
 
 > pip3.5 install virtualenv virtualenvwrapper
+
 > echo 'export WORKON_HOME=~/.virtualenvs' >> ~/.bashrc 
+
 > echo 'VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3.5' >> ~/.bashrc
+
 > echo 'source /usr/bin/virtualenvwrapper.sh' >> ~/.bashrc
+
 > mkvirtualenv -p /usr/bin/python3.5 fst
+
 > deactivate
 
