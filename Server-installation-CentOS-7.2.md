@@ -163,13 +163,14 @@ We are using the way to install Python 3 described here: https://www.digitalocea
 3\. Install support for Python virtualenv
 
 
-A virtualenv is a Python-specific sandbox for your application dependencies. Installing inside a virtualenv is recommended way for Python web applications. 
+A virtualenv is a Python-specific sandbox for your application dependencies. Using a virtualenv is highly recommended for Python web applications. 
 
 > sudo yum -y install python35u-pip
 
 > sudo yum -y install python35u-devel
 
-4\. Create a virtualenv for FST. Call it 'fst'.
+
+4\. Create a virtualenv for FST named 'fst'.
 
 > sudo yum -y install python-virtualenvwrapper
 
@@ -178,11 +179,11 @@ A virtualenv is a Python-specific sandbox for your application dependencies. Ins
 > source /usr/bin/virtualenvwrapper.sh
 
 
-5\. Activating and deactivating your virtualenv
+5\. Using your virtualenv
 
-Note! All FST-specific commands will only work inside your virtualenv. 
+Note! FST-specific commands only work inside your virtualenv. Learn how to work with it!
 
-Activate the virtualenv with this command. The prompt automatically changes to show you the current virtualenv. 
+Enter using the command 'workon'. The prompt automatically changes to show you the current virtualenv. 
 
 > [fst@fst-server py_env]$ workon fst
 
