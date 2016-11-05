@@ -14,7 +14,7 @@
 FST can be installed on a single Linux server. We suggest virtual machines with at least 512 MB RAM and 20 GB disk. Tested operating systems are Ubuntu 16.0.4 LST and CentOS 7.2.
 
 
-For convenience we sometimes refer to material from other online tutorials, in particular these: 
+These online tutorials contain relevant information and sometimes go into more detail: 
 
 https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-centos-7. 
 
