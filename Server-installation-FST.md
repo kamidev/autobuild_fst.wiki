@@ -137,6 +137,10 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-cento
 2\. Create a virtualenv for FST named 'fst'.
 
 
+A virtualenv is a Python-specific sandbox for your application dependencies. Installing you application inside a virtualenv is highly recommended for Python web applications. 
+
+> mkvirtualenv fst
+
 3\. Using your virtualenv
 
 Note! FST-specific commands only work inside your virtualenv. Learn how to work with it!
