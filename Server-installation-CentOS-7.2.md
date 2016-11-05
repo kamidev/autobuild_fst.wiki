@@ -68,27 +68,28 @@ Check the password of your new user. You will need it later!
 > logout
 
 
-* Setup SSH login without password for your new user
+* Now setup SSH login without password for your new user
 
-Here is how to create SSH keys: 
+For testing purposes it may be best to create a new SSH key. Here is how to create one: 
 
 https://help.github.com/articles/checking-for-existing-ssh-keys/
 
 https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 
-For testing purposes it’s best to create a new SSH key. 
 
-Choose the SSH key you want and upload the key from your local machine.
+Choose your SSH key and upload it from your local machine.
 
 
 > ssh-copy-id ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 
+
+* You should now be able to log in without password.
+
+
 > ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 
-You should now be able to log in without password.
 
-
-* Disable root login
+* When this works, disable root login
 
 
 > ssh -i YOUR_SSH_KEY root@IP-OF-SERVER
@@ -115,7 +116,7 @@ This should fail! Allowing root login is insecure.
 
 > ssh -i YOUR_SSH_KEY root@IP-OF-SERVER
 
-This is safer.
+This should work! Using a dedicated user is safer.
 
 ssh -i YOUR_SSH_KEY <FST-USER>@IP-OF-SERVER
 
