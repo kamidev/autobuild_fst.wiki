@@ -132,8 +132,7 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubunt
 1\. Install prerequisites
 
 
-Different Linux distributions have different installation routines. 
-Pick the right one for your server!
+Different Linux distributions have different installation routines:
 
 
 [[Installing prerequisites on CentOS 7.2]]
