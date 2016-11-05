@@ -14,8 +14,6 @@
 
 FST can be installed on a single Linux server. We suggest virtual machines with at least512 MB RAM and 20 GB disk. Recommended operating systems are Ubuntu 16.0.4 LST and CentOS 7.2. 
 
-Currently it is not necessary to install Postgres, but this may change in later versions.
-
 
 For convenience we sometimes refer to material from other online tutorials, in particular these: 
 
