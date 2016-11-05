@@ -53,19 +53,14 @@ Login as root again
 
 Create the user 'fst'. The commands are slightly different on Ubuntu and CentOS.
 
-Ubuntu version
 
-> adduser fst; usermod -aG sudo fst
+> adduser fst; usermod -aG sudo fst  # Ubuntu version
 
-CentOS version 
-
-> adduser fst; passwd fst; gpasswd -a fst wheel
-
-Logout
+> adduser fst; passwd fst; gpasswd -a fst wheel  # CentOS version 
 
 > logout
 
-Remember the password of your new user. You will need it!
+Check that your new user can login
 
 > ssh fst@IP-OF-SERVER
 
@@ -120,7 +115,7 @@ This should fail!
 
 > ssh -i YOUR_SSH_KEY root@IP-OF-SERVER
 
-This should work! 
+This should work
 
 ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 
