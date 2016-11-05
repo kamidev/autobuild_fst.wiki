@@ -17,7 +17,7 @@ FST can be installed on a single Linux server. We suggest virtual machines with 
 NOTE! Before installing FST on a public server, make sure you feel comfortable installing and 
 running FST on your local development machine. See the separate guide for local FST installation.
 
-For convenience, we sometimes refer to material from other online tutorials. In particular, these were useful:
+For convenience, we sometimes refer to material from other online tutorials. In particular, we found these useful:
 
 https://www.digitalocean.com/community/tutorials
 
