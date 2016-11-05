@@ -39,7 +39,7 @@ If this is your first login, you will see something like this.
 
 > The authenticity of host '123.123.123.123 (123.123.123.123)' can't be established.
 > ECDSA key fingerprint is
-> 79:95:46:1a:ab:37:11:8e:86:54:36:38:bb:3c:fa:c0.
+> 79:95:46:37:11:8e:86:54:36:38:bb:3c:fa:c0.
 > Are you sure you want to continue connecting (yes/no)?
 
 Answer yes. Then change your root password.
@@ -51,16 +51,16 @@ Login as root again
 
 > ssh root@IP-OF-SERVER
 
-Create the user 'fst'. The commands are slightly different on Ubuntu and CentOS.
-
+The commands for adding users are slightly different on Ubuntu and CentOS.
 
 > adduser fst; usermod -aG sudo fst  # Ubuntu version
 
 > adduser fst; passwd fst; gpasswd -a fst wheel  # CentOS version 
 
-> logout
 
 Check that your new user can login
+
+> logout
 
 > ssh fst@IP-OF-SERVER
 
