@@ -23,7 +23,7 @@ https://www.digitalocean.com/community/tutorials
 
 https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-centos-7. 
 
-Note that our setup is a little different. FST use Python 3 and not Python 2. And we do currently use Sqlite instead of  Postgres.
+Note that FST currently uses SQLite, installing Postgres is not necessary.
 
 
 _NOTE! Before installing FST on a public server, make sure you feel comfortable installing and 
