@@ -14,14 +14,16 @@
 
 FST can be installed on a single Linux server. We suggest virtual machines with at least512 MB RAM and 20 GB disk. Recommended operating systems are Ubuntu 16.0.4 LST and CentOS 7.2. 
 
-NOTE! Before installing FST on a public server, make sure you feel comfortable installing and 
-running FST on your local development machine. See the separate guide for local FST installation.
 
-For convenience, we sometimes refer to material from other online tutorials. 
+For convenience we sometimes refer to material from other online tutorials, in particular these: 
 
 https://www.digitalocean.com/community/tutorials
 
 https://help.github.com
+
+
+_NOTE! Before installing FST on a public server, make sure you feel comfortable installing and 
+running FST on your local development machine. See the separate guide for local FST installation._
 
 
 ### Part A - Server setup ###
@@ -30,7 +32,7 @@ https://help.github.com
 This part describes how to setup a brand new server. 
 
 
-* Check your root login
+1\. Check your root login
 
 > ssh root@IP-OF-SERVER
 
@@ -41,17 +43,14 @@ If this is your first login, you will see something like this.
 > 79:95:46:1a:ab:37:11:8e:86:54:36:38:bb:3c:fa:c0.
 > Are you sure you want to continue connecting (yes/no)?
 
-Answer yes. Now change your root password and logout.
-
-> logout
+Answer yes. Then change your root password.
 
 
+2\. Create a new user
 
-* Create a new user with sudo permission. 
+Login as root again and create the user 'fst'.
 
-Login as root and create the user 'fst'.
-
-> ssh -i <YOUR_SSH_KEY> root@<IP-OF-SERVER>
+> ssh root@IP-OF-SERVER
 
 > adduser fst 
 
@@ -61,14 +60,14 @@ Login as root and create the user 'fst'.
 
 > logout
 
-Save the password of your new user. You will need it later!
+Remember the password of your new user, you will need it!
 
 > ssh fst@IP-OF-SERVER
 
 > logout
 
 
-* Setup password-less SSH access for 'fst' user
+3\. Give password-less SSH access to your new user
 
 
 It may be best to create a new SSH key. Here is how to do that: 
@@ -90,7 +89,7 @@ You should now be able to log in without password.
 > ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 
 
-* Edit your server's SSH configuration and disable root login
+4\. Disable root login by editing your server's SSH configuration 
 
 
 > ssh -i YOUR_SSH_KEY root@IP-OF-SERVER
@@ -110,18 +109,18 @@ Save file. Then restart SSH and logout
 > logout 
 
 
-* Check your logins
+5\. Check that your logins work as expected
 
-This should fail! Allowing root login is insecure.
+This should fail! 
 
 > ssh -i YOUR_SSH_KEY root@IP-OF-SERVER
 
-This should work! Using a dedicated user is safer.
+This should work! 
 
 ssh -i YOUR_SSH_KEY <FST-USER>@IP-OF-SERVER
 
 
-If something goes wrong, more information can be found here:
+Allowing root login is insecure. Using a dedicated user is safer. If something goes wrong setting up SSH access, more information can be found here:
 
 https://www.digitalocean.com/community/tutorials/how-to-connect-to-your-droplet-with-ssh 
 
@@ -130,9 +129,9 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-cento
 
 ### Part B - Install FST prerequisites ###
 
-* Login via SSH to your server
 
-* Use the standard package manager to update installed packages
+1\. Use the standard package manager to install 
+
 
 > sudo yum -y update
 
@@ -141,7 +140,7 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-cento
 > sudo yum -y install nginx
  
 
-* Install Python 3
+2\. Install Python 3
 
 Python 3 is the default Python on Ubuntu 16, but not yet on CentOS. 
 
@@ -159,7 +158,7 @@ Here is one way to install Python 3: https://www.digitalocean.com/community/tuto
 > python3.5 -V  # currently returns "Python 3.5.2"
 
 
-* Install support for Python virtualenv
+3\. Install support for Python virtualenv
 
 
 A virtualenv is a Python-specific sandbox that keeps your application dependencies isolated and controlled. Installing inside a virtualenv is recommended for most Python applications. Note! Python 3 and FST-specific commands will only work inside your virtualenv.
@@ -168,7 +167,7 @@ A virtualenv is a Python-specific sandbox that keeps your application dependenci
 
 > sudo yum -y install python35u-devel
 
-* Create a virtualenv for FST. In this guide, we name it 'py_env'.
+4\. Create a virtualenv for FST. In this guide, we name it 'py_env'.
 
 
 > mkdir ~/py_env
@@ -177,7 +176,7 @@ A virtualenv is a Python-specific sandbox that keeps your application dependenci
 
 > pyvenv-3.5 fst # For this guide, we call it ’fst’.
 
-* Activating and deactivating your virtualenv
+5\. Activating and deactivating your virtualenv
 
 
 Activate the virtualenv with this command. The prompt automatically changes to show you the current virtualenv. 
@@ -202,7 +201,7 @@ Logout from your server. If you have snapshot facilites, this is a good time to 
 
 ### Part C - Install the latest version of FST ###
 
-* Fetch the latest version of FST from Github
+1\. Fetch the latest version of FST from Github
 
 Currently the latest version is the develop branch of https://github.com/kamidev/autobuild_fst.git. This will change in later versions of this document.
 
@@ -231,7 +230,7 @@ Here is a more detailed deployment tutorial for Django and CentOS 7.2: https://w
 
 ### Part D - Setup FST demo database ###
 
-* Run simple test suite
+1\. Run simple test suite
 
 > source ~/py_env/fst/bin/activate
 
@@ -240,23 +239,23 @@ Here is a more detailed deployment tutorial for Django and CentOS 7.2: https://w
 > python manage.py test
 
 
-* Patch some Swedish translations
+2\. Patch some Swedish translations
 
 > cp -r deploy/dj10_translation_fix/LC_MESSAGES/ /home/fst/py_env/fst/lib/python3.5/site-packages/django/contrib/admin/locale/sv
 
 
-* Run tests again
+3\. Run tests again
 
 > python manage.py test
 
-* Install FST demo database
+4\. Install FST demo database
 
 > ./deploy/reset_testdb.sh
 
 
 ### Part E - Webserver configuration ###
 
-* Test running FST with development webserver
+1\. Try running FST with development webserver
 
 > python manage.py runserver IP-OF-YOUR-SERVER:8000
 
@@ -277,14 +276,14 @@ Open ”http://<IP-OF-YOUR-SERVER>:8000” with a web browser. You will probably
 
 > You may need to add <IP-OF-YOUR-SERVER> to ALLOWED_HOSTS.
 
-* Fix error message by adding your IP-address to the right config file.
+2\. Fix error message by adding your IP-address to the right config file.
 
 > vi fst_web/demo_settings.py
 
 Find the line with 'ALLOWED_HOSTS' and replace 'xxx.xx.xxx.xxx' with your ip-address. 
 
 
-* Test FST with Gunicorn
+3\. Try running FST with production server Gunicorn
 
 Gunicorn is a production web server that works well with Django.
 
@@ -293,7 +292,7 @@ Gunicorn is a production web server that works well with Django.
 Open ”http://IP-OF-YOUR-SERVER:8000” with a web browser and login as ’admin’.
 If everything looks good, then hit crtl-C and return to the terminal.
 
-* Setup Gunicorn systemd service file for FST
+4\. Create systemd file to run FST as a service
  
 Copy the default version of this file to the right place
 > cd ~/fst/
@@ -314,7 +313,7 @@ Now FST is running but not yet visible on the Internet.
 
 The file ”/etc/nginx/nginx.conf” can be used to configure external web traffic. 
 
-* Replace it with FST-specific file
+1\. Replace default nginx configuration with FST-specific file
 
 > cd ~/fst
 
@@ -322,7 +321,7 @@ The file ”/etc/nginx/nginx.conf” can be used to configure external web traff
 
 > sudo cp  deploy/nginx/nginx.conf /etc/nginx/nginx.conf
 
-* Then edit it.
+1\. Configure nginx
 
 > sudo vi /etc/nginx/nginx.conf
 
@@ -337,17 +336,17 @@ Find this part:
 Replace ”xx.xxx.xsx.xxx” with YOUR_IP_ADDRESS and save the file.
 
 
-* setup some permissions
+3\. setup some necessary permissions
 
 > sudo usermod -a -G fst nginx
 
 > chmod 710 /home/fst
 
-* Then test your nginx configuration
+4\. Test your nginx configuration
 
 > sudo nginx -t
 
-* If no errors are present, start service and enable restart at boot:
+4\. Start FST as service and also enable restart at boot:
 
 > sudo systemctl start nginx
 
@@ -355,11 +354,11 @@ Replace ”xx.xxx.xsx.xxx” with YOUR_IP_ADDRESS and save the file.
 
 Go to YOUR_IP_ADDRESS with a webbrowser - you should now see FST!
 
-* Configure DNS
+5\. Configure DNS
 
-If you want to use a domain name instead of an IP address, you must configure DNS. The exact steps depends on your hosting provider. Here is one example of a typical procedure: 
+_If you want to use a domain name instead of an IP address, you should also configure DNS. The exact steps depends on your hosting provider. Here is one example of a typical procedure: _
 
-https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean
+_https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
 
 
 ### Part G - Clean up and secure your installation ###
