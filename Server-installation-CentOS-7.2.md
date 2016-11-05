@@ -1,13 +1,12 @@
 ###### CONTENT OF THIS GUIDE ######
 
 -  Intro
-- A Server setup
-- B Install FST prerequisites
-- C Install latest version of FST
-- D Setup FST demo database
-- E Configure webserver 
-- F Configure webproxy
-- G Clean up and secure your installation
+- A Setup server
+- B Install prerequisites
+- C Install latest version
+- D Setup and test demo database
+- E Configure webserver and webproxy
+- F Clean up and secure your installation
 
 
 ### Intro ###
@@ -28,7 +27,7 @@ _NOTE! Before installing FST on a public server, make sure you feel comfortable 
 running FST on your local development machine. See the separate guide for local FST installation._
 
 
-### Part A - Server setup ###
+### Part A - Setup server ###
 
 
 This part describes how to setup a brand new server. 
@@ -129,7 +128,7 @@ https://www.digitalocean.com/community/tutorials/how-to-connect-to-your-droplet-
 https://www.digitalocean.com/community/tutorials/initial-server-setup-with-centos-7
 
 
-### Part B - Install FST prerequisites ###
+### Part B - Install prerequisites ###
 
 
 1\. Use the standard package manager to install 
@@ -185,29 +184,30 @@ Note! FST-specific commands only work inside your virtualenv. Learn how to work 
 
 Enter using the command 'workon'. The prompt automatically changes to show you the current virtualenv. 
 
-> [fst@fst-server py_env]$ workon fst
+> [fst@fst-server ~]$ workon fst
 
-> (fst) [fst@fst-server py_env]$ python
+> (fst) [fst@fst-server ~]$ python
 
 > Python 3.5.2 
 
 
 Use this command to exit your virtualenv.
 
-> (fst) [fst@fst-server py_env]$ deactivate
+> (fst) [fst@fst-server ~]$ deactivate
 
-> [fst@fst-server py_env]$ python
+> [fst@fst-server ~]$ python
 
 > Python 2.7.5
 
 
 Logout from your server. If you have snapshot facilites, this is a good time to backup your work.
 
+
 ### Part C - Install the latest version of FST ###
 
 1\. Fetch the latest version of FST from Github
 
-Currently the latest version is the develop branch of https://github.com/kamidev/autobuild_fst.git. This will change in later versions of this document.
+_Currently the latest version is the develop branch of https://github.com/kamidev/autobuild_fst.git. This will change in later versions of this document._
 
 > export FST_REPO=https://github.com/kamidev/autobuild_fst.git
 
@@ -215,7 +215,7 @@ Currently the latest version is the develop branch of https://github.com/kamidev
 
 > cd fst
 
-> git checkout develop  # This will be unnecessary later
+> git checkout develop  # This step will also become unnecessary soon
 
 
 2\. Install dependencies.
@@ -234,13 +234,12 @@ Currently the latest version is the develop branch of https://github.com/kamidev
 You should now see a list of commands from Django.
 
 
-### Part D - Setup FST demo database ###
+### Part D - Setup and test demo database ###
 
 1\. Run simple test suite
 
-> source ~/py_env/fst/bin/activate
 
-> cd fst
+> cd fst; workon fst
 
 > python manage.py test
 
@@ -259,9 +258,7 @@ You should now see a list of commands from Django.
 > ./deploy/reset_testdb.sh
 
 
-### Part E - Webserver configuration ###
-
-1\. Try running FST with development webserver
+5\. Try running FST with development webserver
 
 > python manage.py runserver IP-OF-YOUR-SERVER:8000
 
@@ -282,23 +279,26 @@ Open ”http://<IP-OF-YOUR-SERVER>:8000” with a web browser. You will probably
 
 > You may need to add <IP-OF-YOUR-SERVER> to ALLOWED_HOSTS.
 
-2\. Fix error message by adding your IP-address to the right config file.
+6\. Fix error message by adding your IP-address to the right config file.
 
 > vi fst_web/demo_settings.py
 
 Find the line with 'ALLOWED_HOSTS' and replace 'xxx.xx.xxx.xxx' with your ip-address. 
 
 
-3\. Try running FST with production server Gunicorn
+### Part E - Configure webserver and webproxy ###
 
-Gunicorn is a production web server that works well with Django.
+
+1\. Try running FST with production server Gunicorn
+
+Gunicorn is a production webserver that works well with Django.
 
 > gunicorn --bind IP-OF-YOUR-SERVER:8000 fst_web.wsgi:application
 
 Open ”http://IP-OF-YOUR-SERVER:8000” with a web browser and login as ’admin’.
 If everything looks good, then hit crtl-C and return to the terminal.
 
-4\. Create systemd file to run FST as a service
+2\. Create systemd file to run FST as a service
  
 Copy the default version of this file to the right place
 > cd ~/fst/
@@ -315,11 +315,9 @@ Start this service. Also make it restart at boot.
 Now FST is running but not yet visible on the Internet.
 
 
-### Part F - Webproxy configuration ###
-
 The file ”/etc/nginx/nginx.conf” can be used to configure external web traffic. 
 
-1\. Replace default nginx configuration with FST-specific file
+3\. Replace default nginx configuration with FST-specific file
 
 > cd ~/fst
 
@@ -327,7 +325,7 @@ The file ”/etc/nginx/nginx.conf” can be used to configure external web traff
 
 > sudo cp  deploy/nginx/nginx.conf /etc/nginx/nginx.conf
 
-1\. Configure nginx
+4\. Configure nginx
 
 > sudo vi /etc/nginx/nginx.conf
 
@@ -342,17 +340,17 @@ Find this part:
 Replace ”xx.xxx.xsx.xxx” with YOUR_IP_ADDRESS and save the file.
 
 
-3\. setup some necessary permissions
+5\. setup some necessary permissions
 
 > sudo usermod -a -G fst nginx
 
 > chmod 710 /home/fst
 
-4\. Test your nginx configuration
+6\. Test your nginx configuration
 
 > sudo nginx -t
 
-4\. Start FST as service and also enable restart at boot:
+7\. Start FST as service and also enable restart at boot:
 
 > sudo systemctl start nginx
 
@@ -360,13 +358,13 @@ Replace ”xx.xxx.xsx.xxx” with YOUR_IP_ADDRESS and save the file.
 
 Go to YOUR_IP_ADDRESS with a webbrowser - you should now see FST!
 
-5\. Configure DNS
+8\. Configure DNS
 
 _If you want to use your domain name instead of an IP address, you must also configure DNS. The exact steps depend on your hosting provider and we cannot provide them here. However, here is an example of a typical procedure: 
 _https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
 
 
-### Part G - Clean up and secure your installation ###
+### Part E - Clean up and secure your installation ###
 
 
 It’s probably easiest to get FST up and running before performing these additional steps.
