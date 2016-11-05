@@ -3,8 +3,8 @@
 -  Intro
 - A Setup server
 - B Install prerequisites
-- C Install latest version
-- D Setup and test demo database
+- C Install latest version of FST
+- D Install and test demo database
 - E Configure webserver and webproxy
 - F Clean up and secure your installation
 
@@ -172,7 +172,7 @@ The 'deactivate' command exits your virtualenv.
 Logout from your server. If you have snapshot facilites, this is a good time to backup your work.
 
 
-### Part C - Install the latest version of FST ###
+### Part C - Install latest version of FST ###
 
 1\. Fetch the latest version of FST from Github
 
@@ -210,7 +210,7 @@ NOTE! This must be done inside a Python virtualenv.
 You should now see a list of commands from Django.
 
 
-### Part D - Setup and test demo database ###
+### Part D - Install and test demo database ###
 
 1\. Run simple test suite
 
