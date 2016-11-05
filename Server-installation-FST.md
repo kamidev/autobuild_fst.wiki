@@ -130,7 +130,7 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-cento
 
 ### Part B - Install prerequisites ###
 
-1\.Install prerequisites
+1\. Install prerequisites
 
 
 This part is a little different depending on what Linux distribution your server comes with. 
@@ -190,13 +190,20 @@ _Currently the latest version is the develop branch of https://github.com/kamide
 
 2\. Install dependencies.
 
-> workon fst
+NOTE! This must be done inside a Python virtualenv.
+
+
+> workon fst  # Activate virtualenv 'fst'
 
 > pip install --upgrade pip
 
 > pip install -r requirements.txt
 
-3\. Check that Django was installed
+3\. Apply a patch that improves a few Swedish translations
+
+> cp -r deploy/dj10_translation_fix/LC_MESSAGES/ /home/fst/py_env/fst/lib/python3.5/site-packages/django/contrib/admin/locale/sv
+
+4\. Check if Django is installed
 
 > python manage.py
 
@@ -213,20 +220,13 @@ You should now see a list of commands from Django.
 
 > python manage.py test
 
-
-2\. Patch some Swedish translations
-
-> cp -r deploy/dj10_translation_fix/LC_MESSAGES/ /home/fst/py_env/fst/lib/python3.5/site-packages/django/contrib/admin/locale/sv
-
-
-3\. Run tests again
-
-> python manage.py test
+All tests should pass.
 
 4\. Install FST demo database
 
 > ./deploy/reset_testdb.sh
 
+There should be no error messages. 
 
 5\. Try running FST with development webserver
 
