@@ -132,7 +132,14 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-cento
 
 1\.Install prerequisites
 
+
+This part is a little different depending on what Linux distribution your server comes with. 
+
+
 [[Installing prerequisites on CentOS 7.2]]
+
+[[Installing prerequisites on Ubuntu 16.04 TLS]]
+
 
 2\. Create a virtualenv for FST named 'fst'.
 
