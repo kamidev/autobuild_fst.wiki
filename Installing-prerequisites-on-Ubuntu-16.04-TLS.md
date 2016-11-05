@@ -1,6 +1,4 @@
-Install Ubuntu packages using apt-get.
-
-1\. Install the latest supported versions of necessary packages
+1\. Install the necessary packages using apt-get.
 
 > sudo apt-get update
 
@@ -16,7 +14,3 @@ A virtualenv is a Python-specific sandbox for your application dependencies. Ins
 > export WORKON_HOME=~/.virtualenvs
 
 > source /usr/local/bin/virtualenvwrapper.sh
-
-
-
-
