@@ -68,7 +68,7 @@ Check the password of your new user. You will need it later!
 > logout
 
 
-* Now setup SSH login without password for your new user
+* SSH login without password for your new user
 
 For testing purposes it may be best to create a new SSH key. Here is how to create one: 
 
@@ -83,18 +83,16 @@ Choose your SSH key and upload it from your local machine.
 > ssh-copy-id ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 
 
-* You should now be able to log in without password.
+You should now be able to log in without password.
 
 
 > ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 
 
-* When this works, disable root login
+* Edit your SSH configuration and disable root login
 
 
 > ssh -i YOUR_SSH_KEY root@IP-OF-SERVER
-
-Edit your SSH configuration 
 
 > vi /etc/ssh/sshd_config
 
