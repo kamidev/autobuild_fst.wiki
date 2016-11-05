@@ -47,15 +47,21 @@ Answer yes. Then change your root password.
 
 2\. Create a new user
 
-Login as root again and create the user 'fst'.
+Login as root again
 
 > ssh root@IP-OF-SERVER
 
-> adduser fst 
+Create the user 'fst'. The commands are slightly different on Ubuntu and CentOS.
 
-> passwd fst
+Ubuntu version
 
-> gpasswd -a fst wheel
+> adduser fst; usermod -aG sudo fst
+
+CentOS version 
+
+> adduser fst; passwd fst; gpasswd -a fst wheel
+
+Logout
 
 > logout
 
