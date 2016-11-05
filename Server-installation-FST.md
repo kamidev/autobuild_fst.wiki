@@ -121,8 +121,6 @@ ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 
 Allowing root login is insecure. Using a dedicated user is safer. If something goes wrong setting up SSH access, more information can be found here:
 
-https://www.digitalocean.com/community/tutorials/how-to-connect-to-your-droplet-with-ssh 
-
 https://www.digitalocean.com/community/tutorials/initial-server-setup-with-centos-7
 
 
