@@ -17,9 +17,13 @@ FST can be installed on a single Linux server. We suggest virtual machines with 
 
 For convenience we sometimes refer to material from other online tutorials, in particular these: 
 
+https://help.github.com
+
 https://www.digitalocean.com/community/tutorials
 
-https://help.github.com
+https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-centos-7. 
+
+Note that our setup is a little different. FST use Python 3 and not Python 2. And we do currently use Sqlite instead of  Postgres.
 
 
 _NOTE! Before installing FST on a public server, make sure you feel comfortable installing and 
@@ -167,14 +171,14 @@ A virtualenv is a Python-specific sandbox for your application dependencies. Ins
 
 > sudo yum -y install python35u-devel
 
-4\. Create a virtualenv for FST. In this guide, we name it 'py_env'.
+4\. Create a virtualenv for FST. Call it 'fst'.
 
+> sudo yum -y install python-virtualenvwrapper
 
-> mkdir ~/py_env
+> export WORKON_HOME=~/.virtualenvs
 
-> cd ~/py_env
+> source /usr/bin/virtualenvwrapper.sh
 
-> pyvenv-3.5 fst # For this guide, we call it ’fst’.
 
 5\. Activating and deactivating your virtualenv
 
@@ -182,7 +186,7 @@ Note! All FST-specific commands will only work inside your virtualenv.
 
 Activate the virtualenv with this command. The prompt automatically changes to show you the current virtualenv. 
 
-> [fst@fst-server py_env]$ source ~/py_env/fst/bin/activate
+> [fst@fst-server py_env]$ workon fst
 
 > (fst) [fst@fst-server py_env]$ python
 
@@ -215,19 +219,21 @@ Currently the latest version is the develop branch of https://github.com/kamidev
 > git checkout develop  # This will be unnecessary later
 
 
-* Install dependencies. (If you are asked to upgrade pip, do it).
+2\. Install dependencies.
 
-> source ~/py_env/fst/bin/activate
+> workon fst
+
+> pip install --upgrade pip
 
 > pip install -r requirements.txt
+
+3\. Check that Django was installed
 
 > python manage.py
 
 
 You should now see a list of commands from Django.
 
-
-Here is a more detailed deployment tutorial for Django and CentOS 7.2: https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-centos-7. Note! Skip the Postgres and Python parts of this tutorial.
 
 ### Part D - Setup FST demo database ###
 
@@ -357,7 +363,7 @@ Go to YOUR_IP_ADDRESS with a webbrowser - you should now see FST!
 
 5\. Configure DNS
 
-_If you want to use a domain name instead of an IP address, you should also configure DNS. The exact steps depends on your hosting provider. Here is one example of a typical procedure: 
+_If you want to use your domain name instead of an IP address, you must also configure DNS. The exact steps depend on your hosting provider and we cannot provide them here. However, here is an example of a typical procedure: 
 _https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
 
 
