@@ -1,4 +1,6 @@
-1\. Use the standard package manager to install 
+CentOS package manager is called yum. 
+
+1\. Install development libraries and nginx
 
 
 > sudo yum -y update
@@ -10,9 +12,7 @@
 
 2\. Install Python 3
 
-Python 3 is not yet the default on CentOS. 
-
-There are several ways to install Python 3, the one we use is described here: https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-local-programming-environment-on-centos-7.
+Python 3 is not yet the default on CentOS. There are several ways to install it, one is described here: https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-local-programming-environment-on-centos-7.
 
 
 > sudo yum -y install yum-utils
@@ -29,7 +29,7 @@ There are several ways to install Python 3, the one we use is described here: ht
 3\. Install support for Python virtualenv
 
 
-A virtualenv is a Python-specific sandbox for your application dependencies. Using a virtualenv is highly recommended for Python web applications. 
+A virtualenv is a Python-specific sandbox for your application dependencies. Installing you application inside a virtualenv is highly recommended for Python web applications. 
 
 > sudo yum -y install python35u-pip
 
