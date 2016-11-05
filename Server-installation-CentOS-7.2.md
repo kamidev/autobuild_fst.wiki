@@ -30,7 +30,7 @@ https://help.github.com
 This part describes how to setup a brand new server. 
 
 
-* First, make sure you can login and have root access.
+* Check your root login
 
 > ssh root@IP-OF-SERVER
 
@@ -47,9 +47,9 @@ Answer yes. Now change your root password and logout.
 
 
 
-* Create a new user with sudo rights. 
+* Create a new user with sudo permission. 
 
-Let's create the user 'fst'. First login as root.
+Login as root and create the user 'fst'.
 
 > ssh -i <YOUR_SSH_KEY> root@<IP-OF-SERVER>
 
@@ -61,16 +61,17 @@ Let's create the user 'fst'. First login as root.
 
 > logout
 
-Check the password of your new user. You will need it later!
+Save the password of your new user. You will need it later!
 
 > ssh fst@IP-OF-SERVER
 
 > logout
 
 
-* SSH login without password for your new user
+* Setup password-less SSH access for 'fst' user
 
-For testing purposes it may be best to create a new SSH key. Here is how to create one: 
+
+It may be best to create a new SSH key. Here is how to do that: 
 
 https://help.github.com/articles/checking-for-existing-ssh-keys/
 
@@ -89,7 +90,7 @@ You should now be able to log in without password.
 > ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 
 
-* Edit your SSH configuration and disable root login
+* Edit your server's SSH configuration and disable root login
 
 
 > ssh -i YOUR_SSH_KEY root@IP-OF-SERVER
@@ -108,7 +109,8 @@ Save file. Then restart SSH and logout
 
 > logout 
 
-* Now check your logins
+
+* Check your logins
 
 This should fail! Allowing root login is insecure.
 
