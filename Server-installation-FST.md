@@ -199,8 +199,6 @@ NOTE! This must be done inside a Python virtualenv.
 
 > workon fst   # Activate virtualenv 'fst'
 
-> pip install --upgrade pip
-
 > pip install -r requirements.txt
 
 3\. Apply a patch that improves a few Swedish translations
@@ -212,7 +210,7 @@ NOTE! This must be done inside a Python virtualenv.
 > python manage.py
 
 
-You should now see a list of commands from Django.
+This will display a list of Django admin commands.
 
 
 ### Part D - Install demo database and run tests ###
