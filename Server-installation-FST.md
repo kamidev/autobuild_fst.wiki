@@ -149,9 +149,13 @@ A virtualenv is a Python-specific sandbox for your application dependencies. Ins
 
 3\. How to use your virtualenv
 
-Note! FST-specific commands only work inside your virtualenv.
+Note! This guide assumes you install Django and FST inside a virtualenv. 
+Commands from the terminal will not work as expected unless you do.
 
-Enter using the command 'workon'. The prompt automatically changes to show you the current virtualenv. 
+Type 'workon NAME_OF_ENV' in the terminal to enter your virtualenv.
+Until you exit, your app uses a separate python with it's own libraries.
+The prompt automatically changes to display the name of the virtualenv. 
+
 
 > [fst@fst-server ~]$ workon fst
 
@@ -160,7 +164,7 @@ Enter using the command 'workon'. The prompt automatically changes to show you t
 > Python 3.5.2 
 
 
-The 'deactivate' command exits your virtualenv.
+Type 'deactivate' to exit your virtualenv.
 
 > (fst) [fst@fst-server ~]$ deactivate
 
