@@ -203,7 +203,7 @@ NOTE! This must be done inside a Python virtualenv.
 
 3\. Apply a patch that improves a few Swedish translations
 
-> cp -r deploy/dj10_translation_fix/LC_MESSAGES/ /home/fst/py_env/fst/lib/python3.5/site-packages/django/contrib/admin/locale/sv
+> cp -r deploy/dj10_translation_fix/LC_MESSAGES/ /home/fst/.virtualenvs/fst/lib/python3.5/site-packages/django/contrib/admin/locale/sv
 
 4\. Make sure Django is installed
 
