@@ -143,17 +143,17 @@ Follow the instructions for CentOS or Ubuntu:
 2\. Create a virtualenv for FST named 'fst'.
 
 
-A virtualenv is a Python-specific sandbox for your application dependencies. Installing you application inside a virtualenv is highly recommended for Python web applications. 
+A virtualenv is a Python-specific sandbox for your application dependencies. Installing inside a virtualenv is highly recommended for Python applications. 
 
 > mkvirtualenv fst
 
 3\. How to use your virtualenv
 
-Note! This guide assumes you install Django and FST inside a virtualenv. 
+Note! The rest of this guide assume that you install Django and FST inside a virtualenv. 
 Commands from the terminal will not work as expected unless you do.
 
 Type 'workon NAME_OF_ENV' in the terminal to enter your virtualenv.
-Until you exit, your app uses a separate python with it's own libraries.
+Your app will now use a separate python with it's own libraries.
 The prompt automatically changes to display the name of the virtualenv. 
 
 
@@ -173,7 +173,8 @@ Type 'deactivate' to exit your virtualenv.
 > Python 2.7.5
 
 
-Logout from your server. This may be a good time to backup your server.
+You have now installed all prerequisites. 
+This may be a good time to backup your server.
 
 
 ### Part C - Install latest version of FST ###
