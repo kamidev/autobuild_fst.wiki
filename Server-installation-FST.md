@@ -337,7 +337,7 @@ Replace ”xx.xxx.xsx.xxx” with YOUR_IP_ADDRESS and save the file.
 
 > sudo usermod -a -G fst nginx
 
-> chmod 710 /home/fst
+> sudo chmod 710 /home/fst
 
 6\. Test your nginx configuration
 
