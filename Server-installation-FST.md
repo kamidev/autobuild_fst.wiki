@@ -272,8 +272,6 @@ Then run the development server again.
 
 You should now see a login screen and no error messages.
 
-![FST login screen](http://imgur.com/02wU5DS)
-
 If you want to play around with FST, do so. 
 If you make changes and don't want to keep them, just reset the demo database. 
 
