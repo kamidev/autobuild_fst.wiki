@@ -242,13 +242,14 @@ You should see something like this...
 > Starting development server at IP-OF-YOUR-SERVER:8000/
 
 
-Open ”http://IP-OF-YOUR-SERVER:8000” with a web browser. You will probably see an error message.
+Open ”http://IP-OF-YOUR-SERVER:8000” with a web browser. 
+You will probably see an error message containing this phrase:
 
 > You may need to add <IP-OF-YOUR-SERVER> to ALLOWED_HOSTS.
 
-Exit the development server by pressing Ctrl-C.
+Exit the development server by pressing Ctrl-C. Then fix the error.
 
-3\. Fix error message by adding your IP-address to the right config file.
+3\. Enable FST to run by adding your IP-address to the right config file.
 
 > vi fst_web/demo_settings.py
 
@@ -258,12 +259,12 @@ Find the line with 'ALLOWED_HOSTS' and replace 'xxx.xx.xxx.xxx' with your ip-add
 Then run the development server again.
 > python manage.py runserver IP-OF-YOUR-SERVER:8000
 
-It should now work without error messages.
+You should now see a login screen and no error messages.
 
+If you want to play around with FST, do so. 
+If you make changes and don't want to keep them, just reset the demo database. 
 
-4\. Read more about working with FST's database
-
-[[ Working with FST's database ]]
+> ./deploy/reset_testdb.sh
 
 ### Part E - Configure webserver and webproxy ###
 
