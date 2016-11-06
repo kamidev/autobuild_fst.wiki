@@ -8,5 +8,5 @@ _The most important technical documentation is summarized below._
 
 [[Install on a Linux server |Server installation FST]]
 
-[Official documentation of web framework Django](https://docs.djangoproject.com/en/1.10/)
+[The web framework Django](https://www.djangoproject.com/en/1.10/)
 
