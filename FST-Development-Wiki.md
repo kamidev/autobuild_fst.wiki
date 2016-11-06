@@ -7,4 +7,4 @@ _The most important technical documentation is summarized below._
 
 [[Installing FST on an external server|Server installation FST]]
 
-[[Official documentation of web framework Django]](https://docs.djangoproject.com/en/1.10/)
+[Official documentation of web framework Django](https://docs.djangoproject.com/en/1.10/)
