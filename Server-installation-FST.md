@@ -147,7 +147,7 @@ A virtualenv is a Python-specific sandbox for your application dependencies. Ins
 
 > mkvirtualenv fst
 
-3\. Use your virtualenv
+3\. How to use your virtualenv
 
 Note! FST-specific commands only work inside your virtualenv.
 
