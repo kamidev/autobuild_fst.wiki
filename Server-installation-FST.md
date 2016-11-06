@@ -225,7 +225,7 @@ All tests should pass.
 
 1\. Install FST demo database
 
-Just run these commands to setup the demo database.
+Run these commands to setup the demo database.
 If you want more details, see [[ Working with FST's database ]].
 
 > cd ~/fst; workon fst
@@ -279,6 +279,7 @@ If you want to play around with FST, do so.
 If you make changes and don't want to keep them, just reset the demo database. 
 
 > ./deploy/reset_testdb.sh
+
 
 ### Part E - Configure webserver and webproxy ###
 
