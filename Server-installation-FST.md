@@ -132,7 +132,7 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubunt
 1\. Install prerequisites
 
 
-Different Linux distributions have different installation routines:
+Follow the instructions for CentOS or Ubuntu:
 
 
 [[Installing prerequisites on CentOS 7.2]]
@@ -279,6 +279,7 @@ Make sure the path to FST inside this file match your installation
 Start this service. Also make it restart at boot. 
 
 > sudo systemctl start gunicorn
+
 > sudo systemctl enable gunicorn
 
 Now FST is running but not yet visible on the Internet.
