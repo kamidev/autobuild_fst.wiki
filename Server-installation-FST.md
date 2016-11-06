@@ -6,7 +6,7 @@
 - C Install latest version of FST
 - D Install and test demo database
 - E Configure webserver and webproxy
-- F Clean up and secure your installation
+- F Optional steps after installation
 
 
 ### Intro ###
@@ -329,8 +329,25 @@ Replace ”xx.xxx.xsx.xxx” with YOUR_IP_ADDRESS and save the file.
 
 Open http://YOUR_IP_ADDRESS with a webbrowser. 
 If you see FST, you now have a working installation on port 80.
+Congratulations!
 
-8\. Optional: use your own domain name instead of IP address
+
+### Part E - Optional steps after installation ###
+
+It’s probably easiest to get FST up and running before performing any of these additional steps.
+
+1\. Use HTTPS
+
+In production, you must use https for secure publication of your FST feeds.
+ 
+_Note! You must own your domain name and have a matching SSL certificate. 
+The exact steps for this depends on who manages your domains and certificates. 
+But here is one example using free certificates from Let's Encrypt on Digital Ocean._
+
+_https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7_
+
+
+2\. Use your own domain name instead of IP address
 
 Edit your nginx configuration
 > sudo vi /etc/nginx/nginx.conf
@@ -347,26 +364,12 @@ Replace YOUR_IP_ADDRESS with your domain name, save the file and restart nginx.
 
 _Note! The DNS information for your domain must be setup correctly.
 The exact steps for this depends on who manages your domains. 
-However, here is an example of a typical DNS setup procedure:_
+Here is an example of a DNS setup procedure:_
  
 _https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
 
-9\. Optional: use HTTPS
 
-In production, you should use https for secure publication of your FST feeds.
- 
-_Note! You must own your domain name and have a matching SSL certificate. 
-The exact steps for this depends on who manages your domains and certificates. 
-But here is one example using free certificates from Let's Encrypt on Digital Ocean._
-
-_https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7_
-
-
-### Part E - Clean up and secure your installation ###
-
-
-It’s probably easiest to get FST up and running before performing these additional steps.
-
+3. Secure and cleanup your installation
 
 Instructions for configuring firewall, timeserver and swap file: 
 https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-centos-7-servers
