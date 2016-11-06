@@ -226,7 +226,6 @@ All tests should pass.
 1\. Install FST demo database
 
 Run these commands to setup the demo database.
-If you want more details, see [[ Working with FST's database ]].
 
 > cd ~/fst; workon fst
 > ./deploy/reset_testdb.sh
@@ -251,11 +250,11 @@ You should see something like this...
 
 
 Open ”http://IP-OF-YOUR-SERVER:8000” with a web browser. 
-You will probably get an error message containing this phrase:
+On a server, you will see an error message containing this phrase:
 
 > You may need to add IP-OF-YOUR-SERVER to ALLOWED_HOSTS.
 
-Exit the development server by pressing Ctrl-C. Then fix the error.
+Exit the development server by pressing Ctrl-C. Fix the error if necessary.
 
 3\. Enable FST to run by adding your IP-address to the right config file.
 
@@ -280,6 +279,7 @@ If you make changes and don't want to keep them, just reset the demo database.
 
 > ./deploy/reset_testdb.sh
 
+See [[ Working with FST's database ]] for more details about that.
 
 ### Part E - Configure webserver and webproxy ###
 
