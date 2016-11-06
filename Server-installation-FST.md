@@ -209,16 +209,21 @@ NOTE! This must be done inside a Python virtualenv.
 
 > python manage.py
 
-
 This will display a list of Django admin commands.
+
+5\. Run simple test suite. 
+
+> python manage.py test
+
+All tests should pass.
 
 
 ### Part D - Install demo database and run tests ###
 
 1\. Install FST demo database
 
+Just run these commands to setup the demo database.
 If you want more details, see [[ Working with FST's database ]].
-Otherwise, just run these commands to setup a demo database.
 
 > cd ~/fst; workon fst
 > ./deploy/reset_testdb.sh
@@ -243,7 +248,7 @@ You should see something like this...
 
 
 Open ”http://IP-OF-YOUR-SERVER:8000” with a web browser. 
-You will probably see an error message containing this phrase:
+You will probably get an error message containing this phrase:
 
 > You may need to add <IP-OF-YOUR-SERVER> to ALLOWED_HOSTS.
 
@@ -254,9 +259,8 @@ Exit the development server by pressing Ctrl-C. Then fix the error.
 > vi fst_web/demo_settings.py
 
 Find the line with 'ALLOWED_HOSTS' and replace 'xxx.xx.xxx.xxx' with your ip-address. 
-
-
 Then run the development server again.
+
 > python manage.py runserver IP-OF-YOUR-SERVER:8000
 
 You should now see a login screen and no error messages.
