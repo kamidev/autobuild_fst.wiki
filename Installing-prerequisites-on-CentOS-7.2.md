@@ -32,7 +32,9 @@ Python 3 is not yet the default on CentOS. There are several ways to install it,
 A virtualenv is a Python-specific sandbox for your application dependencies. Installing you application inside a virtualenv is highly recommended for Python web applications. 
 
 
-> pip3.5 install virtualenv virtualenvwrapper
+> sudo pip3.5 install --upgrade pip
+
+> sudo pip3.5 install virtualenv virtualenvwrapper
 
 > echo 'export WORKON_HOME=~/.virtualenvs' >> ~/.bashrc 
 
@@ -40,7 +42,12 @@ A virtualenv is a Python-specific sandbox for your application dependencies. Ins
 
 > echo 'source /usr/bin/virtualenvwrapper.sh' >> ~/.bashrc
 
+> source ~/.bashrc
+
+This command should now create your virtualenv 'fst'
+
 > mkvirtualenv -p /usr/bin/python3.5 fst
 
-> deactivate
+Finally, exit your virtualenv. You are going to use it later.
 
+> deactivate
