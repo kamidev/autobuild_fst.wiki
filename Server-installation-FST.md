@@ -369,10 +369,8 @@ Here is an example of a DNS setup procedure:_
 _https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
 
 
-3. Secure and cleanup your installation
+3\. Secure and cleanup your installation
 
-Instructions for configuring firewall, timeserver and swap file: 
-https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-centos-7-servers
-
+This has been moved to a separate page [[Securing your server]].
 
 
