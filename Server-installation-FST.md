@@ -173,7 +173,7 @@ Type 'deactivate' to exit your virtualenv.
 > Python 2.7.5
 
 
-Logout from your server. If you have snapshot facilites, this is a good time to backup your work.
+Logout from your server. This may be a good time to backup your server.
 
 
 ### Part C - Install latest version of FST ###
@@ -188,7 +188,7 @@ _Currently the latest version is the develop branch of https://github.com/kamide
 
 > cd fst
 
-> git checkout develop  # This step will also become unnecessary soon
+> git checkout develop  
 
 
 2\. Install dependencies.
@@ -206,7 +206,7 @@ NOTE! This must be done inside a Python virtualenv.
 
 > cp -r deploy/dj10_translation_fix/LC_MESSAGES/ /home/fst/py_env/fst/lib/python3.5/site-packages/django/contrib/admin/locale/sv
 
-4\. Check if Django is installed
+4\. Make sure Django is installed
 
 > python manage.py
 
@@ -214,24 +214,26 @@ NOTE! This must be done inside a Python virtualenv.
 You should now see a list of commands from Django.
 
 
-### Part D - Install and test demo database ###
-
-1\. Run simple test suite
-
-
-> cd fst; workon fst
+5\. Run simple test suite
 
 > python manage.py test
 
 All tests should pass.
 
-4\. Install FST demo database
+
+### Part D - Install and test demo database ###
+
+1\.
+
+> cd fst; workon fst
+
+2\. Install FST demo database
 
 > ./deploy/reset_testdb.sh
 
 There should be no error messages. 
 
-5\. Try running FST with development webserver
+3\. Try running FST with development webserver
 
 > python manage.py runserver IP-OF-YOUR-SERVER:8000
 
@@ -252,7 +254,7 @@ Open ”http://IP-OF-YOUR-SERVER:8000” with a web browser. You will probably s
 
 > You may need to add <IP-OF-YOUR-SERVER> to ALLOWED_HOSTS.
 
-6\. Fix error message by adding your IP-address to the right config file.
+4\. Fix error message by adding your IP-address to the right config file.
 
 > vi fst_web/demo_settings.py
 
