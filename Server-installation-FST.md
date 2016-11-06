@@ -327,15 +327,30 @@ Replace ”xx.xxx.xsx.xxx” with YOUR_IP_ADDRESS and save the file.
 
 > sudo systemctl enable nginx
 
-Go to YOUR_IP_ADDRESS with a webbrowser. 
-You should now have a working installation of FST.
+Open http://YOUR_IP_ADDRESS with a webbrowser. 
+If you see FST, you now have a working installation on port 80.
 
-8\. Configure SSL and domain name
+8\. Configure SSL
 
 For secure publication of your feeds, you should use HTTPS. 
-If you want to use your domain name instead of the IP address, you must also configure DNS.
 
-_The exact steps for this depend on your hosting provider. However, here are examples of typical procedures: 
+9\. Use your own domain name instead of IP address
+
+Edit your nginx configuration
+> sudo vi /etc/nginx/nginx.conf
+
+Find this part:
+
+
+    server {
+            listen 80;
+            server_name YOUR-IP_ADDRESS;
+
+
+Replace YOUR_IP_ADDRESS with your domain name, save the file and restart nginx.
+
+_Note! Make sure DNS for your domain is configured correctly.
+The exact steps for this depend on your who manages your domains. However, here is an example of a typical procedure: 
 _https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
 
 
