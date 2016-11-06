@@ -1,3 +1,6 @@
+_This guide describes how to install FST on a public server. At the end, you will have a working installation with a small demo database. The goal is to be able to experiment and evaluate._
+
+
 ###### CONTENT OF THIS GUIDE ######
 
 -  Intro
