@@ -111,7 +111,7 @@ Save file. Then restart SSH and logout
 
 5\. Check your logins
 
-This should fail! 
+This should fail!
 
 > ssh -i YOUR_SSH_KEY root@IP-OF-SERVER
 
@@ -214,26 +214,16 @@ NOTE! This must be done inside a Python virtualenv.
 You should now see a list of commands from Django.
 
 
-5\. Run simple test suite
+### Part D - Install demo database and run tests ###
 
-> python manage.py test
+1\. Install FST demo database
 
-All tests should pass.
-
-
-### Part D - Install and test demo database ###
-
-1\.
-
-> cd fst; workon fst
-
-2\. Install FST demo database
-
+> cd ~/fst; workon fst
 > ./deploy/reset_testdb.sh
 
 There should be no error messages. 
 
-3\. Try running FST with development webserver
+2\. Try running FST with development webserver
 
 > python manage.py runserver IP-OF-YOUR-SERVER:8000
 
@@ -254,12 +244,17 @@ Open ”http://IP-OF-YOUR-SERVER:8000” with a web browser. You will probably s
 
 > You may need to add <IP-OF-YOUR-SERVER> to ALLOWED_HOSTS.
 
-4\. Fix error message by adding your IP-address to the right config file.
+3\. Fix error message by adding your IP-address to the right config file.
 
 > vi fst_web/demo_settings.py
 
 Find the line with 'ALLOWED_HOSTS' and replace 'xxx.xx.xxx.xxx' with your ip-address. 
 
+3\. Run simple test suite
+
+> python manage.py test
+
+All tests should pass.
 
 ### Part E - Configure webserver and webproxy ###
 
@@ -332,11 +327,16 @@ Replace ”xx.xxx.xsx.xxx” with YOUR_IP_ADDRESS and save the file.
 
 > sudo systemctl enable nginx
 
-Go to YOUR_IP_ADDRESS with a webbrowser - you should now see FST!
+Go to YOUR_IP_ADDRESS with a webbrowser. 
+You should now have a working installation of FST.
 
-8\. Configure DNS
+8\. Configure DNS and/or SSL
 
-_If you want to use your domain name instead of an IP address, you must also configure DNS. The exact steps depend on your hosting provider and we cannot provide them here. However, here is an example of a typical procedure: 
+_If you want to use your domain name instead of the IP address, you must also configure DNS. 
+And for secure publication of your feeds, you should probably use HTTPS._ 
+
+
+_The exact steps depend on your hosting provider. However, here are examples of typical procedures: 
 _https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
 
 
