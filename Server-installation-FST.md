@@ -330,11 +330,7 @@ Replace ”xx.xxx.xsx.xxx” with YOUR_IP_ADDRESS and save the file.
 Open http://YOUR_IP_ADDRESS with a webbrowser. 
 If you see FST, you now have a working installation on port 80.
 
-8\. Configure SSL
-
-For secure publication of your feeds, you should use HTTPS. 
-
-9\. Use your own domain name instead of IP address
+8\. Optional: use your own domain name instead of IP address
 
 Edit your nginx configuration
 > sudo vi /etc/nginx/nginx.conf
@@ -349,9 +345,21 @@ Find this part:
 
 Replace YOUR_IP_ADDRESS with your domain name, save the file and restart nginx.
 
-_Note! Make sure DNS for your domain is configured correctly.
-The exact steps for this depend on your who manages your domains. However, here is an example of a typical procedure: 
+_Note! The DNS information for your domain must be setup correctly.
+The exact steps for this depends on who manages your domains. 
+However, here is an example of a typical DNS setup procedure: 
 _https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
+
+9\. Optional: use HTTPS
+
+In production, you should use https for secure publication of your FST feeds.
+ 
+_Note! You must have domain name and a matching SSL certificate. 
+The exact steps for setting up HTTPS depend on who manages your domains and certificates.
+Here is one way using free certificates from Let's Encrypt:
+
+https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7
+_
 
 
 ### Part E - Clean up and secure your installation ###
