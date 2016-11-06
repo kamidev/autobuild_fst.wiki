@@ -293,6 +293,7 @@ If everything looks good, then hit crtl-C and return to the terminal.
  
 Copy the default version of this file to the right place
 > cd ~/fst/
+
 > sudo cp  deploy/gunicorn/gunicorn.service /etc/systemd/system/gunicorn.service
 
 Make sure the path to FST inside this file match your installation
