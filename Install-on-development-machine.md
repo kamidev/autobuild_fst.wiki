@@ -1,1 +1,1 @@
-https://github.com/kamidev/autobuild_fst/wiki/Server-installation-FST/_edit#part-b---install-prerequisites
+https://github.com/kamidev/autobuild_fst/wiki/Server-installation-FST/#part-b---install-prerequisites
