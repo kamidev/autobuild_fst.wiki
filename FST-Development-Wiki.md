@@ -5,4 +5,6 @@ _Note that code, code comments and commit messages are all in English. However, 
 _The most important technical documentation is summarized below._
 
 
-[[Installation on external server|Server installation FST]]
+[[Installing FST on an external server|Server installation FST]]
+
+[[Officila documentation of web framework Django]](https://docs.djangoproject.com/en/1.10/)
