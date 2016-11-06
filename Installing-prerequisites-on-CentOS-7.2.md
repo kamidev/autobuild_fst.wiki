@@ -1,16 +1,19 @@
 CentOS package manager is called yum. 
 
-1\. Install development libraries and nginx
+1\. Install development libraries
 
 
 > sudo yum -y update
 
 > sudo yum -y install epel-release 
 
+
+2\. Install nginx (you can skip this step for a development machine).
+
 > sudo yum -y install nginx
  
 
-2\. Install Python 3
+3\. Install Python 3
 
 Python 3 is not yet the default on CentOS. There are several ways to install it, one is described here: https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-local-programming-environment-on-centos-7.
 
@@ -26,7 +29,7 @@ Python 3 is not yet the default on CentOS. There are several ways to install it,
 > python3.5 -V  # currently returns "Python 3.5.2"
 
 
-3\. Install support for Python virtualenv
+4\. Install support for Python virtualenv
 
 
 A virtualenv is a Python-specific sandbox for your application dependencies. Installing you application inside a virtualenv is highly recommended for Python web applications. 
