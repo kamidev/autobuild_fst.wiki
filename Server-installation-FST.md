@@ -356,7 +356,8 @@ _https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with
 In production, you should use https for secure publication of your FST feeds.
  
 _Note! You must own your domain name and have a matching SSL certificate. 
-The exact steps for configuring HTTPS depend on who manages your domains and certificates. But here is one example using free certificates from Let's Encrypt on Digital Ocean._
+The exact steps for this depends on who manages your domains and certificates. 
+But here is one example using free certificates from Let's Encrypt on Digital Ocean._
 
 _https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7_
 
