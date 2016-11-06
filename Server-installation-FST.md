@@ -369,7 +369,7 @@ Here is an example of a DNS setup procedure:_
 _https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
 
 
-3\. Secure and cleanup your installation
+3\. Improve security
 
 Some notes are now on separate page [[Improving server installation: firewall, timeserver et cetera]].
 
