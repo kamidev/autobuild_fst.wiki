@@ -43,11 +43,3 @@ A virtualenv is a Python-specific sandbox for your application dependencies. Ins
 > echo 'source /usr/bin/virtualenvwrapper.sh' >> ~/.bashrc
 
 > source ~/.bashrc
-
-This command should now create your virtualenv 'fst'
-
-> mkvirtualenv -p /usr/bin/python3.5 fst
-
-Finally, exit your virtualenv. You are going to use it later.
-
-> deactivate
