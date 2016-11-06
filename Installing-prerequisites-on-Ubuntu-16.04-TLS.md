@@ -2,9 +2,14 @@
 
 > sudo apt-get update
 
-> sudo apt-get install build-essential python3-dev python3-pip libpq-dev nginx
+> sudo apt-get install build-essential python3-dev python3-pip libpq-dev 
 
-2\. Install support for Python virtualenv
+2\. Install nginx (you can skip this step for a development machine).
+
+> sudo apt-get install nginx
+
+
+3\. Install support for Python virtualenv
 
 A virtualenv is a Python-specific sandbox for your application dependencies. Installing you application inside a virtualenv is highly recommended for Python web applications. 
 
