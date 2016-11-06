@@ -256,6 +256,10 @@ Find the line with 'ALLOWED_HOSTS' and replace 'xxx.xx.xxx.xxx' with your ip-add
 
 All tests should pass.
 
+4\. Read more about working with FST's database
+
+[[ Working with FST's database ]]
+
 ### Part E - Configure webserver and webproxy ###
 
 
