@@ -371,6 +371,6 @@ _https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with
 
 3\. Improve security
 
-Some notes are now on separate page [[Improving server installation: firewall, timeserver et cetera]].
+Some notes are now on separate page [[Installing firewall and timeserver]].
 
 
