@@ -250,7 +250,7 @@ You should see something like this...
 Open ”http://IP-OF-YOUR-SERVER:8000” with a web browser. 
 You will probably get an error message containing this phrase:
 
-> You may need to add <IP-OF-YOUR-SERVER> to ALLOWED_HOSTS.
+> You may need to add IP-OF-YOUR-SERVER to ALLOWED_HOSTS.
 
 Exit the development server by pressing Ctrl-C. Then fix the error.
 
@@ -258,12 +258,21 @@ Exit the development server by pressing Ctrl-C. Then fix the error.
 
 > vi fst_web/demo_settings.py
 
-Find the line with 'ALLOWED_HOSTS' and replace 'xxx.xx.xxx.xxx' with your ip-address. 
+find this line: 
+
+    # ALLOWED_HOSTS = ['localhost', '127.0.0.1', 'xxx.xx.xx.xxx']
+
+and change it to this:
+
+    ALLOWED_HOSTS = ['localhost', '127.0.0.1', 'YOUR-IP-ADDRESS']
+
 Then run the development server again.
 
 > python manage.py runserver IP-OF-YOUR-SERVER:8000
 
 You should now see a login screen and no error messages.
+
+![FST login screen](http://imgur.com/02wU5DS)
 
 If you want to play around with FST, do so. 
 If you make changes and don't want to keep them, just reset the demo database. 
