@@ -217,6 +217,9 @@ This will display a list of Django admin commands.
 
 1\. Install FST demo database
 
+If you want more details, see [[ Working with FST's database ]].
+Otherwise, just run these commands to setup a demo database.
+
 > cd ~/fst; workon fst
 > ./deploy/reset_testdb.sh
 
@@ -243,17 +246,20 @@ Open ”http://IP-OF-YOUR-SERVER:8000” with a web browser. You will probably s
 
 > You may need to add <IP-OF-YOUR-SERVER> to ALLOWED_HOSTS.
 
+Exit the development server by pressing Ctrl-C.
+
 3\. Fix error message by adding your IP-address to the right config file.
 
 > vi fst_web/demo_settings.py
 
 Find the line with 'ALLOWED_HOSTS' and replace 'xxx.xx.xxx.xxx' with your ip-address. 
 
-3\. Run simple test suite
 
-> python manage.py test
+Then run the development server again.
+> python manage.py runserver IP-OF-YOUR-SERVER:8000
 
-All tests should pass.
+It should now work without error messages.
+
 
 4\. Read more about working with FST's database
 
