@@ -321,7 +321,7 @@ Replace ”xx.xxx.xsx.xxx” with YOUR_IP_ADDRESS and save the file.
 
 > sudo nginx -t
 
-7\. Start FST as service and also enable restart at boot:
+7\. Start FST as service. Enable it to start after server reboot.
 
 > sudo systemctl start nginx
 
@@ -330,13 +330,12 @@ Replace ”xx.xxx.xsx.xxx” with YOUR_IP_ADDRESS and save the file.
 Go to YOUR_IP_ADDRESS with a webbrowser. 
 You should now have a working installation of FST.
 
-8\. Configure DNS and/or SSL
+8\. Configure SSL and domain name
 
-_If you want to use your domain name instead of the IP address, you must also configure DNS. 
-And for secure publication of your feeds, you should probably use HTTPS._ 
+For secure publication of your feeds, you should use HTTPS. 
+If you want to use your domain name instead of the IP address, you must also configure DNS.
 
-
-_The exact steps depend on your hosting provider. However, here are examples of typical procedures: 
+_The exact steps for this depend on your hosting provider. However, here are examples of typical procedures: 
 _https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
 
 
