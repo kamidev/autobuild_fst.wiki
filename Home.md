@@ -16,5 +16,6 @@ _Note that parts of the non-technical project documentation of [Rättsinformatio
 
 ##Deployment and customization##
 
-[[How to work with the database]]
+[[Database administration]]
+
 [[Configuration files]]
