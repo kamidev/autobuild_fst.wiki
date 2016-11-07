@@ -14,4 +14,4 @@ _Note that parts of the non-technical project documentation of [Rättsinformatio
 
 [[Install on Linux server |Server installation FST]]
 
-FST was developed using [Django](https://www.djangoproject.com/), a proven web framework with excellent documentation and tutorials. Running through [this tutorial](https://docs.djangoproject.com/en/1.10/#index-first-steps) will give you a good idea of how the application works.
+FST was developed using [Django](https://www.djangoproject.com/), a proven web framework with excellent documentation and tutorials. Running through [this tutorial](https://docs.djangoproject.com/en/1.10/#index-first-steps) will give you a good idea of how the web service works.
