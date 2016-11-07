@@ -1,15 +1,4 @@
-1\. Use HTTPS
-
-In production, you must use https for secure publication of your FST feeds.
- 
-_Note! You should own your domain name and have a matching SSL certificate. 
-The exact steps for this depends on who manages your domains and certificates. 
-But here is one example using free certificates from Let's Encrypt on Digital Ocean._
-
-_https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7_
-
-
-2\. Use your own domain name instead of IP address
+1\. Use your own domain name instead of IP address
 
 Edit your nginx configuration
 > sudo vi /etc/nginx/nginx.conf
@@ -29,6 +18,18 @@ The exact steps for this depends on who manages your domains.
 Here is an example of a DNS setup procedure:_
  
 _https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
+
+
+2\. Use HTTPS
+
+In production, you must use https for secure publication of your FST feeds.
+ 
+_Note! You should own your domain name and have a matching SSL certificate. 
+The exact steps for this depends on who manages your domains and certificates. 
+But here is one example using free certificates from Let's Encrypt on Digital Ocean._
+
+_https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7_
+
 
 
 3\. Improve security
