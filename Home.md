@@ -13,3 +13,8 @@ _Note that parts of the non-technical project documentation of [Rättsinformatio
 [[Install on development machine |Install on development machine]]
 
 [[Server installation FST]]
+
+##Deployment and customization##
+
+[[How to work with the database]]
+[[Configuration files]]
