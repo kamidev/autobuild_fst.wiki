@@ -1,8 +1,8 @@
 ##Technical information FST##
 
-_Note that code, code comments and commit messages are all in English. However, since the primary users are Swedish Government agencies, all issues (https://github.com/rinfo/fst/issues) for tracking bugs and ongoing development are currently in Swedish._
+_Code, code comments and commit messages for FST are all in English. However, since the primary users are Swedish Government agencies, all issues (https://github.com/rinfo/fst/issues) for tracking bugs and ongoing development are currently in Swedish._
 
-The most important technical documentation is summarized below
+Below is he most important technical documentation
 
 [[Install on development machine |Install on development machine]]
 
