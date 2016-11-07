@@ -10,9 +10,9 @@ running FST on your own machine. Use the guide [[Install on development machine]
 - A [Setup server](#part-a---setup-server)
 - B [Install prerequisites](#part-b---install-prerequisites)
 - C [Install latest version of FST](#part-c---install-latest-version-of-fst)
-- D [Install and test demo database]()
-- E [Configure webserver and webproxy]()
-- F [Optional steps after installation](#part-e---optional-steps-after-installation)
+- D [Install and test demo database](#part-d---install-and-test-demo-database)
+- E [Configure webserver and webproxy](#part-e---configure-webserver-and-webproxy)
+- F [Optional steps after installation](#part-f---optional-steps-after-installation)
 
 
 ### Intro ###
@@ -357,7 +357,7 @@ If you see FST, you now have a working installation on port 80.
 Congratulations!
 
 
-### Part E - Optional steps after installation ###
+### Part F - Optional steps after installation ###
 
 It’s probably easiest to get FST up and running before performing any of these additional steps.
 
