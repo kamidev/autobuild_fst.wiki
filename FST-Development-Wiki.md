@@ -10,5 +10,7 @@ _The most important technical documentation is summarized below._
 
 [Official homepage of web framework Django](https://www.djangoproject.com/)
 
-[Technical documentation from Rättsinformationsprojektet](http://dev.lagrummet.se/dokumentation)
+FST was developed using Django, which has excellent documentation and tutorials. Running through this tutorial should give you a better idea of how FST works: https://docs.djangoproject.com/en/1.10/#index-first-steps
+
+[Project documentation from Rättsinformationsprojektet](http://dev.lagrummet.se/dokumentation)
 
