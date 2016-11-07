@@ -8,8 +8,8 @@ The technical specifications behind FST can be found here: http://dev.lagrummet.
 
 _Note that parts of the non-technical project documentation of [Rättsinformationsprojektet](http://dev.lagrummet.se/dokumentation) may be outdated._
 
-##Getting started with FST##
-
-[[Server installation FST]]
+##FST development##
 
 [[Install on development machine |Install on development machine]]
+
+[[Server installation and deployment]]
