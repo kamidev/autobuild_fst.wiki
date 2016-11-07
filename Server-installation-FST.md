@@ -10,7 +10,7 @@ running FST on your own machine. Use the guide [[Install on development machine]
 - A [Setup server](#part-a---setup-server)
 - B [Install prerequisites](#part-b---install-prerequisites)
 - C [Install latest version of FST](#part-c---install-latest-version-of-fst)
-- D [Install and test demo database](#part-d---install-and-test-demo-database)
+- D [Install and test demo database](#part-d---install-demo-database-and-run-tests)
 - E [Configure webserver and webproxy](#part-e---configure-webserver-and-webproxy)
 - F [Optional steps after installation](#part-f---optional-steps-after-installation)
 
