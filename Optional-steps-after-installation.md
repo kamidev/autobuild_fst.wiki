@@ -15,7 +15,7 @@ Replace YOUR_IP_ADDRESS with your domain name, save the file and restart nginx.
 
 _Note! The DNS information for your domain must be setup correctly.
 The exact steps for this depends on who manages your domains. 
-Here is an example of a DNS setup procedure:_
+But here is one example of a DNS setup procedure:_
  
 _https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
 
