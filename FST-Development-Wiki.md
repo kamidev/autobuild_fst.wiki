@@ -8,7 +8,7 @@ Below is the most important technical documentation
 
 Information about the technical standards behind FST can be found here:
 
-http://dev.lagrummet.se/dokumentation/#specifikationer.
+http://dev.lagrummet.se/dokumentation/#specifikationer. (Swedish version)
  
 In particular, the information model ("begreppsmodellen för svenska rättsinformationspublikationer"), publishing format and URI principles described here is the technical foundation of FST. 
 
