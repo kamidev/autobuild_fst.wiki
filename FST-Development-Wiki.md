@@ -6,13 +6,11 @@ Below is the most important technical documentation
 
 [[Install on Linux server |Server installation FST]]
 
-FST was developed using [Django](https://www.djangoproject.com/), a proven web frameworkd with excellent documentation and tutorials. Running through [this tutorial](https://docs.djangoproject.com/en/1.10/#index-first-steps) should give you a better idea of how FST works: https://docs.djangoproject.com/en/1.10/#index-first-steps
-
 Information about the technical standards behind FST can be found here:
 
 http://dev.lagrummet.se/dokumentation/#specifikationer.
  
-In particular, the information model ("begreppsmodellen för svenska rättsinformationspublikationer"), publishing format and URI principles described here is the technical foundation of FST.
+In particular, the information model ("begreppsmodellen för svenska rättsinformationspublikationer"), publishing format and URI principles described here is the technical foundation of FST. _Note that some of the non-technical project documentation of [Rättsinformationsprojektet](http://dev.lagrummet.se/dokumentation) may be outdated._
 
-_Note that some of the non-technical project documentation of [Rättsinformationsprojektet](http://dev.lagrummet.se/dokumentation) may be outdated._
+FST was developed using [Django](https://www.djangoproject.com/), a proven web frameworkd with excellent documentation and tutorials. Running through [this tutorial](https://docs.djangoproject.com/en/1.10/#index-first-steps) should give you a better idea of how FST works: https://docs.djangoproject.com/en/1.10/#index-first-steps
 
