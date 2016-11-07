@@ -10,6 +10,6 @@ _Note that parts of the non-technical project documentation of [Rättsinformatio
 
 ##Getting started with FST##
 
-[[Install on development machine |Install on development machine]]
-
 [[Server installation FST]]
+
+[[Install on development machine |Install on development machine]]
