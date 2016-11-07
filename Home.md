@@ -12,4 +12,4 @@ _Note that parts of the non-technical project documentation of [Rättsinformatio
 
 [[Install on development machine |Install on development machine]]
 
-[[FST installation on server]]
+[[Server installation of FST]]
