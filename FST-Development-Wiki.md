@@ -10,3 +10,5 @@ _The most important technical documentation is summarized below._
 
 [Official homepage of web framework Django](https://www.djangoproject.com/)
 
+[Technical documentation from Rättsinformationsprojektet](http://dev.lagrummet.se/dokumentation)
+
