@@ -251,17 +251,17 @@ On a server, you will see an error message containing this phrase:
 
 > You may need to add IP-OF-YOUR-SERVER to ALLOWED_HOSTS.
 
-Exit the development server by pressing Ctrl-C. Fix the error if necessary.
+Exit development server by pressing Ctrl-C.
 
 3\. Enable FST to run by adding your IP-address to the right config file.
 
 > vi fst_web/demo_settings.py
 
-find this line: 
+find this commented line: 
 
     # ALLOWED_HOSTS = ['localhost', '127.0.0.1', 'xxx.xx.xx.xxx']
 
-and change it to this:
+uncomment it and change it to this:
 
     ALLOWED_HOSTS = ['localhost', '127.0.0.1', 'YOUR-IP-ADDRESS']
 
