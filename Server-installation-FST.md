@@ -278,7 +278,7 @@ If you make changes and don't want to keep them, just reset the demo database.
 
 > ./deploy/reset_testdb.sh
 
-See [[ Working with FST's database ]] for more details about that.
+See [[ Database administration ]] for more details about the database.
 
 ### Part E - Configure webserver and webproxy ###
 
