@@ -1,4 +1,4 @@
-##Technical information FST##
+##Technical background FST##
 
 FST was developed by Swedish Goverment agencies to make their most important legal information available as Open Data. It is a web service for publishing legal documents and associated metadata in a more reusable way.
 
