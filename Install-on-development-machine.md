@@ -4,13 +4,9 @@ Follow these steps:
 
 1\. Install prequisites
 
-[Linux](https://github.com/kamidev/autobuild_fst/wiki/Server-installation-FST/#part-b---install-prerequisites)
+[Linux](https://github.com/kamidev/autobuild_fst/wiki/Server-installation-FST/#part-b---install-prerequisites), [MacOS](http://cheng.logdown.com/posts/2016/08/12/install-python3-and-virtualenv-on-mac) or [Windows](http://timmyreilly.azurewebsites.net/python-pip-virtualenv-installation-on-windows/)
 
-[MacOS](http://cheng.logdown.com/posts/2016/08/12/install-python3-and-virtualenv-on-mac)
-
-[Windows](http://timmyreilly.azurewebsites.net/python-pip-virtualenv-installation-on-windows/)
-
-_For Mac and Windows, make sure to name your virtual environments folder '.virtualenvironments' instead of '.envs'. That way installation scripts will work as expected._
+_Note! For Mac and Windows, make sure to name your virtual environments folder '.virtualenvs' instead of '.envs'._
 
 2\. [Install latest version of FST](https://github.com/kamidev/autobuild_fst/wiki/Server-installation-FST#part-c---install-latest-version-of-fst)
 
