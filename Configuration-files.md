@@ -6,7 +6,7 @@ When you check out FST from Github it is almost ready to run a demo.
 
 The settings files are configured for a fictional government agency called "Exempelmyndigheten". 
 Almost no configuration changes are necessary. 
-Any exceptions will be described in the [[installation guide|Server installation FST]].
+Any exceptions can be found in the [[installation guide|Server installation FST]].
 
 The basic settings files for demo use can be found in the "fst_web" folder. 
 They are: "settings.py", "demo_settings.py" and "default_instance_settings.py".
