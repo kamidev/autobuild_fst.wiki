@@ -30,7 +30,7 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postg
 ### Part A - Setup server login###
 
 
-This part describes how to configure login for a new server. 
+This part describes how to configure secure SSH access to a new server. 
 
 
 1\. Check your root login
