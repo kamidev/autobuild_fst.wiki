@@ -13,6 +13,6 @@ The settings files deploy FST for a fictional government agency called "Exempelm
 
 - default_instance_settings.py (default values for one particular installation)
 
-_For production use, the last two settings files should be replaced with "local_settings.py" and "instance_settings.py". But that is outside the scope of this page._
+_For production use, the last two settings files should be replaced with "local_settings.py" and "instance_settings.py"._
 
 The demo database comes with two users and a few sample documents. See [[Database administration]] for additional info.
