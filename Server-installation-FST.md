@@ -137,9 +137,9 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubunt
 Follow the instructions for CentOS or Ubuntu:
 
 
-[[Installing prerequisites on CentOS 7.2]]
+[[Installing Python 3 on CentOS 7.2]]
 
-[[Installing prerequisites on Ubuntu 16.04 TLS]]
+[[Installing Python 3 on Ubuntu 16.04 TLS]]
 
 
 2\. Create a virtualenv for FST named 'fst'.
