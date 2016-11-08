@@ -1,4 +1,4 @@
-_Note! The current release of FST does not provide detailed information about all parts of production usage._
+_Note! The current release of FST does not have detailed documentation for production use._
 
 ## Demo use ##
 
