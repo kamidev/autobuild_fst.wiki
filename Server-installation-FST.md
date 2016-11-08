@@ -131,7 +131,7 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubunt
 
 ### Part B - Install prerequisites ###
 
-1\. Install prerequisites
+1\. Install Python 3, virtualenv and virtualenvwrapper
 
 
 Follow the instructions for CentOS or Ubuntu:
