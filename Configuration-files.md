@@ -2,8 +2,8 @@ _Note! The current release of FST does not have detailed documentation for produ
 
 ## Demo use ##
 
-When you check out the latest version of FST from Github it is almost ready to run a demo. 
-The [[installation guide|Server installation FST]] describes how to install the demo database and make a few necessary configuration changes. 
+The latest version of FST from Github comes pre-configured for demo use.
+The [[installation guide|Server installation FST]] describes all steps necessary to make FST run with the demo database. 
 
 The demo database comes with two users and a few sample documents. See [[Database administration]] for additional info.
 
