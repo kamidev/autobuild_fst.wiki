@@ -19,7 +19,7 @@ Working through [this tutorial](https://docs.djangoproject.com/en/1.10/intro/) w
 
 ##Deployment and customization##
 
-_Note! The current release of FST does not provide detailed information about all parts of production usage._
+_Note! The current release of FST does not have detailed documentation for production use._
 
 [[Database administration]]
 
