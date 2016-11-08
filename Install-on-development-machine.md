@@ -1,4 +1,4 @@
-You can work on FST development using any reasonably modern Windows, MacOS or Linux machine.
+You can work on FST development using any reasonably modern Windows, MacOS or Linux machine. Python 3 and Django must be installed.
 
 Follow these steps:
 
