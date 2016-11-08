@@ -12,7 +12,7 @@ _Note that some non-technical project documentation of [Rättsinformationsprojek
 
 FST is implemented using the web framework [Django](https://www.djangoproject.com/), a proven Open Source framework with a strong community and excellent documentation. Working through [this tutorial](https://docs.djangoproject.com/en/1.10/intro/) will help you understand how the code works.
 
-[[Install on development machine |Install on development machine]]
+[[Install FST on development machine |Install on development machine]]
 
 [[Server installation FST]]
 
