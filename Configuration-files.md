@@ -2,14 +2,10 @@ _Note! The current release of FST does not provide detailed information about al
 
 ## Demo use ##
 
-When you check out FST from Github it is almost ready to run a demo. 
+When you check out the latest version of FST from Github it is almost ready to run a demo. 
+The [[installation guide|Server installation FST]] describes how to install the demo database and make any necessary configuration changes. 
 
-The settings files are configured for a fictional government agency called "Exempelmyndigheten". 
-Almost no configuration changes are necessary. 
-Any exceptions can be found in the [[installation guide|Server installation FST]].
+The default settings files are configured for a fictional government agency called "Exempelmyndigheten". For demo use, these files in the "fst_web" folder have effect: "settings.py", "demo_settings.py" and "default_instance_settings.py".
 
-The basic settings files for demo use can be found in the "fst_web" folder. 
-They are: "settings.py", "demo_settings.py" and "default_instance_settings.py".
-
-The database is by default "demo-fst.db", which comes with two users and a few sample documents. 
+The database should  "fst_web/database/fst_demo.db", which comes with two users and a few sample documents. It is 
 See [[Database administration]] for additional info.
