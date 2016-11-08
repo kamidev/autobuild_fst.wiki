@@ -8,6 +8,8 @@ The technical specifications behind FST can be found here: http://dev.lagrummet.
 
 _Note that parts of the non-technical project documentation of [Rättsinformationsprojektet](http://dev.lagrummet.se/dokumentation) may be outdated._
 
+FST is implemented using the web framework [Django](https://www.djangoproject.com/), a proven Open Source framework with a strong community and excellent documentation. We suggest working through [this tutorial](https://docs.djangoproject.com/en/1.10/intro/) to get a better idea of how the code works.
+
 ##FST development##
 
 [[Install on development machine |Install on development machine]]
