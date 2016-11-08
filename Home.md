@@ -1,8 +1,8 @@
 ##Technical background##
 
-FST is a web service for publishing legal documents and associated metadata in a reusable way. It was developed by Swedish Goverment agencies who wanted to publish important legal information as Open Data.
+FST is a web service for publishing legal documents and associated metadata in a reusable way. It was developed by Swedish Goverment agencies who wanted to publish important legal information as Open Data. 
 
-FST works as a complement to existing IT solutions. Agency users upload existing documents and enter metadata via a very simple web interface. The information is automatically transformed to a well-defined, highly structured format and can be published via a newsfeed. 
+FST is designed to complement to existing IT solutions. Agency users upload existing documents and enter metadata via a very simple web interface. The information is automatically transformed to a well-defined, highly structured format and can be published via a newsfeed. 
 
 The technical specifications behind FST can be found here: http://dev.lagrummet.se/dokumentation/#specifikationer (text in Swedish). In particular, the rich information model ([begreppsmodellen för svenska rättsinformationspublikationer](http://dev.lagrummet.se/dokumentation/model.pdf)), [use of newsfeeds for publishing](http://dev.lagrummet.se/dokumentation/system/atom-insamling.pdf) and [principles of persistent URI creation](http://dev.lagrummet.se/dokumentation/system/uri-principer.pdf) are the technical foundation of FST. 
 
