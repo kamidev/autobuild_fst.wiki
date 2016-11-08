@@ -7,7 +7,7 @@ The [[installation guide|Server installation FST]] describes how to install the 
 
 The demo database comes with two users and a few sample documents. See [[Database administration]] for additional info.
 
-The default settings files are configured for a fictional government agency called "Exempelmyndigheten". For demo use, these files in the "fst_web" folder are loaded on startup: 
+The default settings files are configured for a fictional government agency called "Exempelmyndigheten". For demo use, these files in the "fst/fst_web" folder are loaded on startup: 
 
 - settings.py
 
