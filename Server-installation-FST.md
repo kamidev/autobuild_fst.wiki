@@ -7,7 +7,7 @@ running FST on your own machine. Use the guide [[Install on development machine]
 ###### CONTENT OF THIS GUIDE ######
 
 -  Intro
-- A [Setup server](#part-a---setup-server)
+- A [Setup server logins](#part-a---setup-server-logins)
 - B [Install prerequisites](#part-b---install-prerequisites)
 - C [Install latest version of FST](#part-c---install-latest-version-of-fst)
 - D [Install demo database and run tests](#part-d---install-demo-database-and-run-tests)
@@ -27,7 +27,7 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postg
 https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-16-04
 
 
-### Part A - Setup server ###
+### Part A - Setup server logins###
 
 
 This part describes how to setup a brand new server. 
