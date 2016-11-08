@@ -20,7 +20,7 @@ Some of them have been published to the newsfeed.
 _Note. Passwords are equal to user names out-of-the-box. 
 We strongly recommend changing those passwords!_
 
-## Resetting the demo database##
+###Resetting the demo database###
 
 A fresh copy of demo data can be found in the folder "fst_web/fs_doc/fixtures". 
 This is the state of the demo database that comes with the current release.
