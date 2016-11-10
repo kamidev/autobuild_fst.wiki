@@ -22,7 +22,7 @@ A conditional GET is an HTTP GET request that may return an HTTP 304 response (i
 Support for conditonal GET is an open issue but it is currently not implemented. 
 
 
-###W3C validation###
+###W3C validation without errors but some known warnings###
 
 FST should always produce valid feeds according to the [W3C validation service](https://validator.w3.org/feed/).  
 
