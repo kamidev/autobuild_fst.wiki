@@ -13,15 +13,18 @@ FST currently only publishes **complete** ATOM feeds. Every time the feed is upd
 
 Consumers/aggregators of the feed who need to keep track of deleted documents are responsible for comparing with previous versions of the feed.
 
-###Conditional GET (support HTTP 304 when feed has not changed)###
+###Conditional GET is not supported###
 
-Support for conditonal GET is an open issue but currently not implemented. 
+Reading the feed multiple times returns the complete feed every time. 
 
-Reading the feed multiple times will return the complete feed, even if nothing has changed.
+A conditional GET is an HTTP GET request that may return an HTTP 304 response (instead of HTTP 200). An HTTP 304 response indicates that the resource has not been modified since the previous GET, and so the resource is not returned to the client in such a response. See RFC 7232 for details.
+
+Support for conditonal GET is an open issue but it is currently not implemented. 
+
 
 ###W3C validation###
 
-FST produces valid feeds according to the [W3C validation service](https://validator.w3.org/feed/): 
+FST should always produce valid feeds according to the [W3C validation service](https://validator.w3.org/feed/).  
 
 ![](http://imgur.com/lsTsuAF)
 
