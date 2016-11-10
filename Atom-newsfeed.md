@@ -1,5 +1,3 @@
-##Atom newsfeed##
-
 ###Background###
 
 FST use the [ATOM feed standard](https://tools.ietf.org/html/rfc4287) to publish information. 
