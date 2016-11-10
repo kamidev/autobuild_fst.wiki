@@ -1,6 +1,6 @@
 ##Background##
 
-FST uses the [ATOM feed standard](https://tools.ietf.org/html/rfc4287) to publish information. 
+FST publishes information using the [ATOM standard](https://tools.ietf.org/html/rfc4287) for newsfeeds. 
 
 This document describes the use of ATOM feeds to publish Swedish legal information as Open Data. (text in Swedish)
 
