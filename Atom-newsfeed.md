@@ -15,4 +15,6 @@ Consumers/aggregators of the feed who need to keep track of deleted documents ar
 
 ###Conditional GET (support HTTP 304 when feed has not changed)###
 
-Support for conditonal GET is an open issue but currently not implemented. Reading the feed will return HTTP 200 and the complete feed even if nothing has changed since last access.
+Support for conditonal GET is an open issue but currently not implemented. 
+
+Reading the feed multiple times will return the complete feed, even if nothing has changed.
