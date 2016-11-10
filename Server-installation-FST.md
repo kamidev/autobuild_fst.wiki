@@ -114,7 +114,7 @@ This should fail!
 
 This should work
 
-ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
+> ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 
 
 Allowing root login is insecure. Using a dedicated user is safer. If something goes wrong setting up SSH access, more information can be found here:
