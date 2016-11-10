@@ -93,19 +93,16 @@ You should now be able to log in without password.
 
 4\. Finally, disable root login by editing your server's SSH configuration 
 
-Change configuration file
-> sed -i 's/^#PermitRootLogin no/PermitRootLogin no/' /etc/ssh/sshd_config
+Change configuration file and verify change
+<pre>
+sudo sed -i 's/^#PermitRootLogin no/PermitRootLogin no/' /etc/ssh/sshd_config
+sudo sed -i 's/^PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config
+sudo grep PermitRootLogin /etc/ssh/sshd_config
+</pre>
 
-> sed -i 's/^PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config
-
-Verify that the file is changed
-
-> grep PermitRootLogin /etc/ssh/sshd_config
-
-Restart SSH, then logout
+Restart SSH and logout
 
 > systemctl reload sshd
-
 > logout 
 
 
