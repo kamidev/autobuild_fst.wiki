@@ -21,7 +21,7 @@ Reading the feed multiple times will return the complete feed, even if nothing h
 
 ###W3C validation###
 
-FST produces valid feeds according to the W3C validation service: 
+FST produces valid feeds according to the [W3C validation service](https://validator.w3.org/feed/): 
 
 ![](http://imgur.com/lsTsuAF)
 
