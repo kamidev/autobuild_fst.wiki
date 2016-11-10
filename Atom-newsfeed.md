@@ -18,3 +18,12 @@ Consumers/aggregators of the feed who need to keep track of deleted documents ar
 Support for conditonal GET is an open issue but currently not implemented. 
 
 Reading the feed multiple times will return the complete feed, even if nothing has changed.
+
+###W3C validation###
+
+FST produces valid feeds according to the W3C validation service: 
+
+![](http://imgur.com/lsTsuAF)
+
+
+
