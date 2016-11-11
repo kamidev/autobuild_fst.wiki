@@ -36,8 +36,6 @@ These warnings can can safely be ignored. They occur because the validation serv
 
 For demo installations, this can safely be ignored. 
 
-This happens if there is no URL specifying where the feed is published inside the feed itself. 
+This happens if there is no URL specifying where the feed is published inside the feed itself. This is very valuable information for users of a live public feed. 
 
-This is very valuable information for users of the feed. In production use, the file "fst/fst_web/templates/atomfeed.xml" can be configured to return a correct URL. 
-
-Note that this may have security implications and should be configured with care.
+For production use, setup the file "fst/fst_web/templates/atomfeed.xml" to return a valid URL. However, note that this may have security implications and should be configured with care.
