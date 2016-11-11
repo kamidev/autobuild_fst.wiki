@@ -28,15 +28,16 @@ Publishing via FST should always produce valid Atom feeds. This can be verified 
 
 There should never be errors. However, some warnings may occur.   
 
-- There will always be two warnings: "Use of unknown namespace" 
+#### There will always be two warnings: "Use of unknown namespace" ####
 
-These warnings can can safely be ignored. They occure because the validation service doesn't recognize two declarations of older extensions to the ATOM standard. FST currently doesn't use these two extensions, and these warnings may go away in later versions.
+These warnings can can safely be ignored. They occur because the validation service doesn't recognize two declarations of older extensions to the ATOM standard. FST currently doesn't use them and they may be removed in coming versions.
 
-- There may be a warning: "Relative href value on self link: /feed/" 
+#### There may be a warning: "Relative href value on self link: /feed/" ####
 
 For demo installations, this can safely be ignored. 
 
 This happens if there is no URL specifying where the feed is published inside the feed itself. 
 
-This is valuable information for users of the feed and for production use, the file "fst/fst_web/templates/atomfeed.xml" can be configured to return the correct URL. Note that this may have security implications and should be implemented with care.
+This is very valuable information for users of the feed. In production use, the file "fst/fst_web/templates/atomfeed.xml" can be configured to return a correct URL. 
 
+Note that this may have security implications and should be configured with care.
