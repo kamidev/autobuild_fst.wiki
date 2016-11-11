@@ -34,9 +34,9 @@ These warnings can can safely be ignored. They occure because the validation ser
 
 - There may be a warning: "Relative href value on self link: /feed/" 
 
-This happens if there is no URL specifying where the feed is published inside the feed itself. 
-
 For demo installations, this can safely be ignored. 
+
+This happens if there is no URL specifying where the feed is published inside the feed itself. 
 
 This is valuable information for users of the feed and for production use, the file "fst/fst_web/templates/atomfeed.xml" can be configured to return the correct URL. Note that this may have security implications and should be implemented with care.
 
