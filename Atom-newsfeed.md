@@ -36,9 +36,7 @@ These warnings can can safely be ignored. They occure because the validation ser
 
 This happens if there is no URL specifying where the feed is published inside the feed itself. 
 
-This is very valuable information for users of the feed. However, it may have security implications and should be implemented with care.
+For demo installations, this can safely be ignored. 
 
-For demo installations, this is not set and the warning can safely be ignored. 
-
-For productions use, the file "fst/fst_web/templates/atomfeed.xml" should be configured with a correct domain or IP-address. 
+This is valuable information for users of the feed and for production use, the file "fst/fst_web/templates/atomfeed.xml" can be configured to return the correct URL. Note that this may have security implications and should be implemented with care.
 
