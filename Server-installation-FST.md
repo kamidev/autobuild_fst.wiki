@@ -29,9 +29,14 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postg
 
 ### Part A - Setup server login###
 
-
 This part describes how to configure secure SSH access to a new server. 
+Before you begin make sure you have these things available:
 
+- The address (IP-number or name) to your server
+- The root password to your server
+- a local machine with Internet access. 
+
+On the local machine, open a terminal window and follow these instructions:
 
 1\. Check your root login
 
@@ -44,21 +49,31 @@ If this is your first login, you will see something like this.
 > 79:95:46:37:11:8e:86:54:36:38:bb:3c:fa:c0.
 > Are you sure you want to continue connecting (yes/no)?
 
-Answer yes. Then change your root password.
+Answer yes. 
 
+If you don't get any errors, you connect to your server.
 
-2\. Create a new user
+2\. Change root password on the server and enter a new one
+
+The server will ask you to change your password the first time you login.
+ 
+Make up a new password and save it somewhere safe. Then logout
+
+> logout
+
+3\. Create a new user
 
 Login as root again
 
-> ssh root@IP-OF-SERVER
+> ssh root@IP-OF-YOUR-SERVER
 
+
+Make sure you know which operations system is running your server. 
 The commands for adding users are slightly different on Ubuntu and CentOS.
 
 > adduser fst; usermod -aG sudo fst  # Ubuntu version
 
 > adduser fst; passwd fst; gpasswd -a fst wheel  # CentOS version 
-
 
 Logout from your server and check that your new user can login
 
@@ -69,7 +84,7 @@ Logout from your server and check that your new user can login
 > logout
 
 
-3\. Setup password-less login for your new user
+4\. Setup password-less login for your new user
 
 
 You may want to create a new SSH key first. Here is how to do that: 
@@ -91,7 +106,7 @@ You should now be able to log in without password.
 > ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 
 
-4\. Finally, disable root login by editing your server's SSH configuration 
+5\. Finally, disable root login by editing your server's SSH configuration 
 
 Change configuration file and verify change
 <pre>
@@ -106,7 +121,7 @@ Restart SSH and logout
 > logout 
 
 
-5\. Check your logins
+6\. Check your logins
 
 This should fail!
 
